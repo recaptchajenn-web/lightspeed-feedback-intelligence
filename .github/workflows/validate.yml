@@ -45,3 +45,6 @@ jobs:
           done
           git diff --exit-code -- private_ai_v4
           echo "v4 AI aggregates reproduced exactly from the cache, with no API calls."
+
+      - name: Streamlit app renders both pages
+        run: python tests_app.py

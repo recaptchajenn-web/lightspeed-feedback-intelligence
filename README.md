@@ -113,6 +113,8 @@ This division keeps numerical results reproducible while using AI where contextu
 | `private_ai_v4/` | AI queue, approval record and classification cache |
 | `dashboard.html` | Generated interactive dashboard for reference |
 | `Lightspeed_Feedback_Insights.pptx` | Generated slide deck for reference |
+| `streamlit_app.py`, `app_pages/`, `app_data.py` | Interactive Streamlit app: dashboard and the full EDA report |
+| `tests_app.py` | Smoke test that both app pages render |
 
 The repository also contains the dependency files and configuration needed to reproduce the offline workflow.
 
@@ -180,6 +182,19 @@ Individual components can also be run separately:
 | `python pipeline.py --ai-directory private_ai_v4 --out replay_v4` | Reconstructs AI analytical outputs from the saved cache without API calls |
 | `python reports.py --metrics outputs_v4_full` | Generates the dashboard and presentation from the full AI results |
 | `python execute_notebook.py` | Executes the analytical notebook |
+
+### Interactive app
+
+`streamlit_app.py` is a two-page Streamlit app that reads the committed results. It makes no API calls and recalculates nothing.
+
+- **Dashboard:** channel filter, KPIs, monthly volume, AI themes and sentiment, AI coverage, stakeholder actions, app-rating trend, channel scorecards, support categories, merchant linkage and eCommerce sync by cohort (from `outputs_v4_full/`).
+- **EDA report:** the full 12-section `outputs/EDA_Full_Report.html` with all tables and charts.
+
+```bash
+streamlit run streamlit_app.py
+```
+
+`python tests_app.py` checks that both pages render; GitHub Actions runs it on every push.
 
 ### Optional live AI processing
 
