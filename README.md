@@ -10,7 +10,7 @@ The assessment dataset covers **September–November 2026** and contains 5,000 f
 - **Reproduce device pairing problems.** The impact screen surfaced 217 feedback events from 144 distinct inputs. Test pairing and recovery on the reported device models and firmware versions.
 - **Focus the synchronization investigation on migration batch 09B.** Of its 199 support tickets, 53 (26.6%) mentioned eCommerce synchronization. Review the batch’s migration logs and stock updates.
 
-**[Final presentation](Lightspeed_Final_Presentation.pptx)** · [View the generated dashboard](dashboard.html) · [View the generated slide deck](Lightspeed_Feedback_Insights.pptx) · [Explore the full EDA report](outputs/EDA_Full_Report.html)
+**[Final presentation](Lightspeed_Final_Presentation.pptx)** · [Open the interactive dashboard](https://lightspeed-feedback-intelligence.streamlit.app/) · [View the generated slide deck](Lightspeed_Feedback_Insights.pptx) · [Explore the full EDA report](https://lightspeed-feedback-intelligence.streamlit.app/eda_report)
 
 The final presentation (`Lightspeed_Final_Presentation.pptx`) was prepared manually from these results. The dashboard and generated slide deck are produced by `reports.py` as reference outputs.
 
@@ -185,6 +185,8 @@ Individual components can also be run separately:
 | `python execute_notebook.py` | Executes the analytical notebook |
 
 ### Interactive app
+
+**Live app: [lightspeed-feedback-intelligence.streamlit.app](https://lightspeed-feedback-intelligence.streamlit.app/)**
 
 `streamlit_app.py` is a two-page Streamlit app that reads the committed results. It makes no API calls and recalculates nothing.
 
