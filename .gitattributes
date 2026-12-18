@@ -1,0 +1,4 @@
+# Store text with LF endings so outputs regenerated on Windows, macOS and Linux compare cleanly
+* text=auto eol=lf
+*.pptx binary
+*.png binary

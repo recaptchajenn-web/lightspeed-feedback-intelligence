@@ -1,0 +1,4 @@
+source,total,eligible_text,eligible,unique_pairs,submitted,labeled,abstained,failed,held,queued,unclassified,labeled_pairs,abstained_pairs,failed_pairs,reviewed
+review,1000,1000,1000,206,3,2,0,1,997,0,0,2,0,1,0
+support,2400,2400,2112,409,6,6,0,0,2106,0,0,3,0,0,0
+survey,1600,1476,1476,73,7,7,0,0,1469,0,0,2,0,0,0

@@ -1,0 +1,5 @@
+source,score_type,score,sentiment,ai_score_signal,events,paired_events,pct_of_paired
+review,rating,1,negative,no_strong_mismatch,2,2,100.0
+survey,nps,2,negative,no_strong_mismatch,5,7,71.43
+survey,nps,3,negative,no_strong_mismatch,1,7,14.29
+survey,nps,4,negative,no_strong_mismatch,1,7,14.29

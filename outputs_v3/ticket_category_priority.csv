@@ -1,0 +1,17 @@
+ticket_category,ticket_priority,events
+Account & Staff Management,normal,426
+Billing & Subscription,normal,205
+General Inquiry,low,127
+General Inquiry,urgent,40
+Hardware & Peripherals,high,61
+Hardware & Peripherals,normal,534
+Hardware & Peripherals,urgent,62
+Inventory & Catalog,normal,224
+POS Configuration,high,8
+POS Configuration,normal,198
+Payments & Settlements,high,130
+Payments & Settlements,normal,42
+Reporting & Analytics,high,7
+Reporting & Analytics,normal,184
+eCommerce & Omnichannel,high,120
+eCommerce & Omnichannel,normal,32

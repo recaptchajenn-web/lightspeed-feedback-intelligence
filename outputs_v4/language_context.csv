@@ -1,0 +1,17 @@
+source,text_language_hint,reviewer_locale,events
+review,en,en-US,425
+review,es,es-MX,9
+review,fr,fr-CA,52
+review,unknown,en-US,490
+review,unknown,es-MX,14
+review,unknown,fr-CA,10
+support,ambiguous,,19
+support,en,,1592
+support,es,,14
+support,fr,,62
+support,unknown,,713
+survey,en,,746
+survey,es,,20
+survey,fr,,78
+survey,no_text,,124
+survey,unknown,,632

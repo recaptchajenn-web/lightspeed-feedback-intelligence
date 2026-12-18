@@ -1,0 +1,1001 @@
+review_id,merchant_id,rating,review_text,date,platform,app_version,reviewer_locale
+REV-90699,LS-40579,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-03,iOS,6.3.8,en-US
+REV-90875,40510-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-28,Android,6.3.9-a,en-US
+REV-90440,,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-09-20,Android,6.3.9-a,en-US
+REV-90223,40141,2,Checkout reliability fell off a cliff recently. Our bluetooth reader just locks up on 'waiting for card' every third or fourth contactless tap and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-30,iOS,6.4.2,en-US
+REV-90613,40494-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-18,iOS,6.3.8,en-US
+REV-90157,40298-POS,1,"Used to be rock solid, now the Smart Terminal loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-10-31,iOS,6.4.2,en-US
+REV-90828,40408-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-02,iOS,6.4.0,en-US
+REV-90238,,1,"Used to be rock solid, now hardware quality has tanked lately—Bluetooth reader drops connection constantly during peak Saturday afternoon checkout even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-14,iOS,6.4.2,en-US
+REV-90376,40173-POS,1,Gotta hand it to Lightspeed—nothing builds team bonding quite like hand-writing paper credit slips in 2026 while support sends cheerful bot emojis. Masterpiece!,2026-09-16,Android,6.4.1-a,en-US
+REV-90478,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-09,iOS,6.4.2,en-US
+REV-90117,40562-POS,2,"Used to be rock solid, now hardware quality has tanked lately—Bluetooth reader drops connection constantly right when a customer taps Apple Pay even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-15,Android,6.4.1-a,en-US
+REV-90593, ls_40137 ,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-14,iOS,6.4.2,en-US
+REV-91075,40292-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-25,iOS,6.4.2,en-US
+REV-90416, ls_40347 ,2,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-11-28,Web,6.3.9-a,en-US
+REV-90298,,4,Support réactif et interface intuitive pour nos nouveaux serveurs à temps partiel. Rien à redire sur la caisse.,2026-10-14,iOS,6.3.8,fr-CA
+REV-90796,40646-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-07,iOS,6.4.1,en-US
+REV-90130,,2,"Used to be rock solid, now tap-to-pay freezes completely right when a customer taps Apple Pay until we toggle Bluetooth off and back on. Thinking our hardware batch is defective.",2026-11-03,iOS,6.4.2,en-US
+REV-90960,40591-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-08,iOS,6.4.1,en-US
+REV-90121,40519-POS,2,Checkout reliability fell off a cliff recently. The tap terminal loses pairing after waking the stand from sleep—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-09-16,Android,6.4.1-a,en-US
+REV-90825,LS-40428,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-27,iOS,6.3.8,en-US
+REV-90382,,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-09-12,Android,6.4.1-a,en-US
+REV-90417,40330-POS,1,"Ever since our September catalog cutover, web orders for size/color variants aren't decrementing brick-and-mortar stock—we double-sold 6 winter jackets over the weekend that were already gone in-store.",2026-10-21,Web,6.3.9-a,en-US
+REV-91036,40224-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-20,iOS,6.4.1,en-US
+REV-90728,LS-40391,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-18,iOS,6.3.8,en-US
+REV-90464,,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-09,iOS,6.4.1,en-US
+REV-90842,LS-40512,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-26,iOS,6.3.8,en-US
+REV-90608,40474-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-06,iOS,6.4.2,en-US
+REV-90674,LS-40427,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-04,iOS,6.4.1,en-US
+REV-90976,LS-40678,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-13,iOS,6.4.2,en-US
+REV-90474,,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-14,Android,6.3.9-a,en-US
+REV-90696,LS-40287,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-12,iOS,6.4.0,en-US
+REV-91052,40478-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-28,iOS,6.4.0,en-US
+REV-90183,LS-40687,1,1-2 stars until they replace these flaky readers—we thought our contactless puck dock was faulty because contactless payments keep timing out mid-lunch rush and forcing awkward re-rings.,2026-11-19,iOS,6.4.2,en-US
+REV-90916,40137-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-06,iOS,6.4.1,en-US
+REV-90942,40289-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-13,Android,6.4.1-a,en-US
+REV-90319,40490,5,"Excellent outil pour gérer nos deux boutiques, le suivi des stocks par taille et couleur nous fait gagner un temps fou chaque semaine.",2026-10-17,Android,6.3.9-a,fr-CA
+REV-90848,LS-40638,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-09,Android,6.4.1-a,en-US
+REV-90852,40113,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-26,iOS,6.4.2,en-US
+REV-90141,LS-40725,1,"Used to be rock solid, now customers tap their Visa or phone and the card reader beeps once, then the checkout spinner hangs forever mid-lunch rush. Thinking our hardware batch is defective.",2026-10-31,iOS,6.4.2,en-US
+REV-90144,LS-40215,1,Checkout reliability fell off a cliff recently. Our mobile tap v2 just locks up on 'waiting for card' during peak saturday afternoon checkout and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-02,iOS,6.4.2,en-US
+REV-90461,,1,Found out Lightspeed secretly routes non-Plus accounts through slower legacy servers on weekends whenever transaction volume passes $5k so you'll pay for dedicated API tier.,2026-09-19,Android,6.3.9-a,en-US
+REV-90644,40607,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-06,iOS,6.4.0,en-US
+REV-90537,,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-18,iOS,6.3.8,en-US
+REV-90562,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-27,iOS,6.4.2,en-US
+REV-90198,40356-POS,1,"Used to be rock solid, now our tap terminal just locks up on 'Waiting for Card' mid-lunch rush and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-11-28,iOS,6.4.2,en-US
+REV-90765, ls_40550 ,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-25,iOS,6.4.2,en-US
+REV-91045,LS-40505,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-22,Android,6.4.1-a,en-US
+REV-91094,40377-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-22,Android,6.4.1-a,en-US
+REV-90798,40541-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-19,Android,6.3.9-a,en-US
+REV-90285,40318-POS,1,"Great register UI ruined by back-office Payments headaches: another unannounced 72-hour rolling reserve hold on our $14,200 weekend batch across 8 registers while our suppliers expect Monday ACH clears.",2026-10-03,Android,6.3.9-a,en-US
+REV-90303,40581-POS,2,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-10-31,iOS,6.4.2,fr-CA
+REV-90118,LS-40280,1,"Used to be rock solid, now hardware quality has tanked lately—Smart Terminal drops connection constantly after waking the stand from sleep even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-07,Android,6.4.1-a,en-US
+REV-90495,,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-26,iOS,6.4.2,en-US
+REV-91066,40703-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-18,iOS,6.4.2,en-US
+REV-90505,,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-03,iOS,6.3.8,en-US
+REV-90736,LS-40416,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-29,Android,6.4.1-a,en-US
+REV-90581,40601-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-07,iOS,6.4.2,en-US
+REV-90538,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-25,iOS,6.3.8,en-US
+REV-90692, ls_40562 ,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-14,Android,6.4.1-a,en-US
+REV-90768,LS-40218,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-12,iOS,6.4.0,en-US
+REV-90972,LS-40547,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-29,iOS,6.4.2,en-US
+REV-90126,40326,2,"Used to be rock solid, now the tap terminal loses pairing every third or fourth contactless tap—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-10-23,iOS,6.4.2,en-US
+REV-91018,40651-POS,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-01,Android,6.3.9-a,en-US
+REV-90776,LS-40112,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-10,iOS,6.3.8,en-US
+REV-90572,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-08,iOS,6.4.0,en-US
+REV-90215,LS-40210,1,1-2 stars until they replace these flaky readers—we thought our Mobile Tap V2 dock was faulty because contactless payments keep timing out with 10 people in line and forcing awkward re-rings.,2026-11-29,iOS,6.4.2,en-US
+REV-91100,40348-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-05,iOS,6.4.1,en-US
+REV-91090,40367-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-11,Android,6.4.1-a,en-US
+REV-90384,40326-POS,1,Gotta hand it to Lightspeed—nothing builds team bonding quite like hand-writing paper credit slips in 2026 while support sends cheerful bot emojis. Masterpiece!,2026-10-16,Android,6.3.9-a,en-US
+REV-90914,LS-40206,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-03,iOS,6.3.8,en-US
+REV-90165,,1,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—Verifone e285 drops connection constantly after waking the stand from sleep even sitting 6 inches from the counter stand.,2026-11-16,iOS,6.4.2,en-US
+REV-90515,,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-10,Android,6.3.9-a,en-US
+REV-90807,LS-40698,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-24,iOS,6.4.1,en-US
+REV-90385,LS-40367,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-10-28,Android,6.3.9-a,en-US
+REV-90860,40561-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-20,Android,6.3.9-a,en-US
+REV-90723,40160-POS,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-25,iOS,6.4.2,en-US
+REV-91042,40385-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-13,iOS,6.4.0,en-US
+REV-90645,40468,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-17,iOS,6.3.8,en-US
+REV-90865,40140-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-21,iOS,6.4.2,en-US
+REV-90946,40117-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-09,iOS,6.4.1,en-US
+REV-90947,40731-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-24,iOS,6.4.2,en-US
+REV-90890,40500-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-09,iOS,6.4.0,en-US
+REV-90629,LS-40312,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-16,iOS,6.3.8,en-US
+REV-90309,40420-POS,1,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-09-20,Android,6.4.1-a,fr-CA
+REV-91033,40298-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-22,iOS,6.4.2,en-US
+REV-90573,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-27,iOS,6.4.2,en-US
+REV-90986,40224-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-05,iOS,6.4.2,en-US
+REV-90615,40613-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-16,Android,6.3.9-a,en-US
+REV-90266,40405-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair Friday through Sunday batch settlements ($14,200 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow. Serious dealbreaker for multi-location operators.",2026-10-12,iOS,6.4.0,en-US
+REV-90293,40454-POS,2,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-11-15,Android,6.3.9-a,fr-CA
+REV-90676, ls_40430 ,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-02,iOS,6.4.2,en-US
+REV-90414,40395-POS,2,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-11-20,Android,6.3.9-a,en-US
+REV-90349,LS-40513,2,La terminal de pagos pierde conexión en plena hora pico del sábado y tenemos que reiniciar la aplicación frente a los clientes.,2026-09-26,Android,6.3.9-a,es-MX
+REV-90194,40600-POS,1,1-2 stars until they replace these flaky readers—the card reader loses pairing right when a customer taps Apple Pay—battery is at 94% so it's definitely a dying reader unit.,2026-11-11,iOS,6.4.2,en-US
+REV-90958,LS-40173,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-01,Android,6.3.9-a,en-US
+REV-90787,LS-40735,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-30,iOS,6.4.0,en-US
+REV-90263,40528-POS,1,"Great register UI ruined by back-office Payments headaches: Friday through Sunday batch settlements ($14,200 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow.",2026-10-17,iOS,6.3.8,en-US
+REV-91016,40484-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-19,iOS,6.4.2,en-US
+REV-90803,LS-40280,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-17,iOS,6.4.2,en-US
+REV-90361,LS-40541,5,El control de inventario entre nuestras dos tiendas funciona de maravilla y los reportes de cierre son muy claros.,2026-10-12,Android,6.4.1-a,es-MX
+REV-90101, ls_40701 ,1,"Used to be rock solid, now our card reader just locks up on 'Waiting for Card' right when a customer taps Apple Pay and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-09-28,iOS,6.4.1,en-US
+REV-90745,40237,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-26,iOS,6.4.2,en-US
+REV-90600,40153-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-12,iOS,6.4.1,en-US
+REV-91085,40439-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-13,iOS,6.4.2,en-US
+REV-90536,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-14,iOS,6.4.2,en-US
+REV-90560,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-15,iOS,6.4.2,en-US
+REV-90245, ls_40466 ,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (10 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-09-10,iOS,6.4.1,en-US
+REV-90836,LS-40364,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-25,iOS,6.4.1,en-US
+REV-90643, ls_40442 ,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-20,iOS,6.4.2,en-US
+REV-90227,40718-POS,1,Checkout reliability fell off a cliff recently. Hardware quality has tanked lately—mobile tap v2 drops connection constantly every third or fourth contactless tap even sitting 6 inches from the counter stand. Embarrassing in front of regulars.,2026-11-02,iOS,6.4.2,en-US
+REV-90867,40748-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-22,iOS,6.4.2,en-US
+REV-90713,LS-40281,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-18,Android,6.3.9-a,en-US
+REV-90594,40415-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-03,iOS,6.3.8,en-US
+REV-90372,,1,Super impressive how effortless they make raising processing fees while taking 72 hours to answer a critical payout ticket. Truly peak hospitality tech!,2026-09-09,Android,6.4.1-a,en-US
+REV-90453,40583,1,"100% confirmed with two other shop owners on our block: ever since we declined our rep's pitch to upgrade to the Plus plan last month, Lightspeed deliberately throttles our terminal checkout speed on Saturdays to force an upgrade.",2026-09-18,Android,6.4.1-a,en-US
+REV-90948,LS-40402,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-28,iOS,6.4.2,en-US
+REV-90735,LS-40191,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-11,iOS,6.4.0,en-US
+REV-90413,40330-POS,2,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-10-27,Web,6.4.1-a,en-US
+REV-90574,40242-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-15,iOS,6.4.1,en-US
+REV-90989,40700-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-10,iOS,6.4.2,en-US
+REV-90832,40235-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-06,Android,6.3.9-a,en-US
+REV-91039,40531-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-29,iOS,6.4.0,en-US
+REV-90211,LS-40607,1,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—card reader drops connection constantly every third or fourth contactless tap even sitting 6 inches from the counter stand.,2026-10-21,iOS,6.4.2,en-US
+REV-90734,LS-40717,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-12,Android,6.4.1-a,en-US
+REV-90729,40121-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-02,iOS,6.4.1,en-US
+REV-90205,40617-POS,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the tap terminal beeps once, then the checkout spinner hangs forever during peak Saturday afternoon checkout.",2026-11-09,iOS,6.4.2,en-US
+REV-90962,LS-40689,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-13,Android,6.3.9-a,en-US
+REV-90362, ls_40240 ,2,La terminal de pagos pierde conexión en plena hora pico del sábado y tenemos que reiniciar la aplicación frente a los clientes.,2026-09-21,iOS,6.3.8,es-MX
+REV-90218,,1,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely after waking the stand from sleep until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-11-06,iOS,6.4.2,en-US
+REV-90571,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-12,iOS,6.4.0,en-US
+REV-90356,LS-40329,5,El control de inventario entre nuestras dos tiendas funciona de maravilla y los reportes de cierre son muy claros.,2026-09-18,iOS,6.3.8,es-MX
+REV-90797,40365-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-03,Android,6.3.9-a,en-US
+REV-90766,40638-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-30,iOS,6.4.2,en-US
+REV-90827, ls_40239 ,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-11,iOS,6.4.2,en-US
+REV-90877,40736-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-15,Android,6.4.1-a,en-US
+REV-90149,LS-40383,1,1-2 stars until they replace these flaky readers—the Mobile Tap V2 loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit.,2026-11-14,iOS,6.4.2,en-US
+REV-90823,40360-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-20,Android,6.4.1-a,en-US
+REV-91074,40694-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-26,Android,6.4.1-a,en-US
+REV-90506,,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-20,Android,6.3.9-a,en-US
+REV-90548,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-16,iOS,6.4.2,en-US
+REV-90940,40497,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-27,iOS,6.3.8,en-US
+REV-90866,40586-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-21,Android,6.3.9-a,en-US
+REV-90800,40216-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-22,iOS,6.4.2,en-US
+REV-90401,40597,2,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-10-31,Android,6.4.1-a,en-US
+REV-90353,,1,La terminal de pagos pierde conexión en plena hora pico del sábado y tenemos que reiniciar la aplicación frente a los clientes.,2026-11-23,Android,6.3.9-a,es-MX
+REV-90265,40403-POS,1,"Great register UI ruined by back-office Payments headaches: another unannounced 72-hour rolling reserve hold on our $9,650 weekend batch across 4 registers while our suppliers expect Monday ACH clears.",2026-09-13,Android,6.4.1-a,en-US
+REV-90750,LS-40538,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-12,iOS,6.4.2,en-US
+REV-90367,40285,4,El control de inventario entre nuestras dos tiendas funciona de maravilla y los reportes de cierre son muy claros.,2026-11-21,iOS,6.4.2,es-MX
+REV-90732, ls_40377 ,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-14,iOS,6.4.2,en-US
+REV-90813,40312-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-04,iOS,6.4.0,en-US
+REV-91009,40161-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-04,iOS,6.4.2,en-US
+REV-90321,40378-POS,2,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-10-28,iOS,6.4.2,fr-CA
+REV-90747,LS-40490,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-18,iOS,6.4.2,en-US
+REV-90139,,1,"Used to be rock solid, now the Verifone e285 loses pairing every third or fourth contactless tap—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-11-09,iOS,6.4.2,en-US
+REV-90881,40225-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-03,iOS,6.3.8,en-US
+REV-91087,40209-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-06,Android,6.3.9-a,en-US
+REV-90258,40391,2,"Great register UI ruined by back-office Payments headaches: Friday through Sunday batch settlements ($27,150 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow.",2026-10-02,iOS,6.3.8,en-US
+REV-91070,40294-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-04,Android,6.3.9-a,en-US
+REV-90212,LS-40372,1,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—tap terminal drops connection constantly after waking the stand from sleep even sitting 6 inches from the counter stand.,2026-10-21,iOS,6.4.2,en-US
+REV-90314,,4,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-10-29,iOS,6.4.2,fr-CA
+REV-90473,,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-16,iOS,6.4.0,en-US
+REV-90815,LS-40102,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-22,Android,6.4.1-a,en-US
+REV-90739,40213-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-16,iOS,6.3.8,en-US
+REV-90880,LS-40116,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-26,iOS,6.4.1,en-US
+REV-90445,,1,Broken again. 0 stars if I could. Calling our rep Monday morning to demand out of our agreement.,2026-11-10,Android,6.3.9-a,en-US
+REV-90974,LS-40719,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-30,iOS,6.4.0,en-US
+REV-91088,40108-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-17,iOS,6.4.2,en-US
+REV-90422,40354-POS,1,Worst Friday shift in 6 years of running this shop thanks to Lightspeed. Fix it before you lose half your merchants.,2026-09-29,Android,6.3.9-a,en-US
+REV-90270,40542-POS,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair our bookkeeper spends 4 hours every Tuesday trying to tie net bank deposits to daily Z-totals because chargeback fee debits and Friday cutoff batches don't align with store close times. Serious dealbreaker for multi-location operators.",2026-10-19,iOS,6.4.0,en-US
+REV-90129,40380-POS,2,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the contactless puck beeps once, then the checkout spinner hangs forever during peak Saturday afternoon checkout.",2026-10-24,iOS,6.4.2,en-US
+REV-90406, ls_40277 ,2,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-10-27,Android,6.3.9-a,en-US
+REV-90222,LS-40599,1,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—Mobile Tap V2 drops connection constantly mid-lunch rush even sitting 6 inches from the counter stand.,2026-11-19,iOS,6.4.2,en-US
+REV-90191,40254-POS,2,Checkout reliability fell off a cliff recently. Hardware quality has tanked lately—card reader drops connection constantly after waking the stand from sleep even sitting 6 inches from the counter stand. Embarrassing in front of regulars.,2026-11-01,iOS,6.4.2,en-US
+REV-90522,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-21,Android,6.4.1-a,en-US
+REV-91049,40275-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-19,Android,6.4.1-a,en-US
+REV-91084,40523-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-04,Android,6.3.9-a,en-US
+REV-90727,40158,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-20,iOS,6.4.2,en-US
+REV-90794,40182,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-14,Android,6.3.9-a,en-US
+REV-90368,,4,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-24,iOS,6.4.2,es-MX
+REV-91012,LS-40215,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-13,iOS,6.4.1,en-US
+REV-90463,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-16,iOS,6.4.2,en-US
+REV-90518,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-20,iOS,6.4.2,en-US
+REV-90707,40688,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-10,Android,6.3.9-a,en-US
+REV-90248,40739-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (6 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-11-19,iOS,6.4.2,en-US
+REV-90164,40571-POS,2,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—card reader drops connection constantly right when a customer taps Apple Pay even sitting 6 inches from the counter stand.,2026-11-01,iOS,6.4.2,en-US
+REV-90627,40670-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-03,iOS,6.4.0,en-US
+REV-90569,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-02,Android,6.3.9-a,en-US
+REV-90530,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-09,iOS,6.3.8,en-US
+REV-90288, ls_40663 ,2,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-09-24,iOS,6.3.8,fr-CA
+REV-90557,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-16,iOS,6.4.0,en-US
+REV-90208,40345-POS,2,Checkout reliability fell off a cliff recently. Our card reader just locks up on 'waiting for card' every third or fourth contactless tap and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-23,iOS,6.4.2,en-US
+REV-90221,40434-POS,2,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely during peak Saturday afternoon checkout until we toggle Bluetooth off and back on.,2026-11-10,iOS,6.4.2,en-US
+REV-90780,40137-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-07,iOS,6.4.2,en-US
+REV-90252,40373-POS,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair Friday through Sunday batch settlements ($27,150 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow. Serious dealbreaker for multi-location operators.",2026-09-22,iOS,6.3.8,en-US
+REV-91034, ls_40166 ,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-21,Android,6.3.9-a,en-US
+REV-90132,,2,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the contactless puck beeps once, then the checkout spinner hangs forever after waking the stand from sleep.",2026-11-04,iOS,6.4.2,en-US
+REV-90826,40460-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-29,iOS,6.4.2,en-US
+REV-91082,LS-40311,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-15,iOS,6.4.0,en-US
+REV-90884,40424,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-09,iOS,6.4.2,en-US
+REV-90271,40159-POS,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair our bookkeeper spends 4 hours every Tuesday trying to tie net bank deposits to daily Z-totals because chargeback fee debits and Friday cutoff batches don't align with store close times. Serious dealbreaker for multi-location operators.",2026-09-24,iOS,6.4.0,en-US
+REV-90894,LS-40128,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-29,iOS,6.4.2,en-US
+REV-90493,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-24,iOS,6.3.8,en-US
+REV-90498,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-09,Android,6.3.9-a,en-US
+REV-90142,LS-40499,2,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely during peak Saturday afternoon checkout until we toggle Bluetooth off and back on.,2026-11-24,iOS,6.4.2,en-US
+REV-90371,40628-POS,5,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-02,iOS,6.4.2,es-MX
+REV-90781,40414,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-16,iOS,6.4.1,en-US
+REV-90510,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-21,iOS,6.4.0,en-US
+REV-90882,LS-40651,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-07,iOS,6.3.8,en-US
+REV-91083,40669-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-05,iOS,6.4.1,en-US
+REV-90539,,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-17,iOS,6.4.2,en-US
+REV-90527,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-31,iOS,6.4.2,en-US
+REV-90308,40543-POS,5,"Excellent outil pour gérer nos deux boutiques, le suivi des stocks par taille et couleur nous fait gagner un temps fou chaque semaine.",2026-10-14,Android,6.3.9-a,fr-CA
+REV-90793,LS-40626,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-21,iOS,6.4.2,en-US
+REV-90943,40475-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-06,iOS,6.4.0,en-US
+REV-90381,40379-POS,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-10-27,iOS,6.4.2,en-US
+REV-90753, ls_40257 ,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-17,iOS,6.4.2,en-US
+REV-90749,40570-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-31,iOS,6.4.2,en-US
+REV-90677,LS-40554,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-29,iOS,6.4.2,en-US
+REV-91040,40411,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-14,iOS,6.4.1,en-US
+REV-90862, ls_40688 ,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-28,iOS,6.4.1,en-US
+REV-90370,,2,La terminal de pagos pierde conexión en plena hora pico del sábado y tenemos que reiniciar la aplicación frente a los clientes.,2026-11-06,iOS,6.4.2,es-MX
+REV-90965,40608-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-24,iOS,6.4.2,en-US
+REV-90209, ls_40338 ,2,"Used to be rock solid, now customers tap their Visa or phone and the tap terminal beeps once, then the checkout spinner hangs forever mid-lunch rush. Thinking our hardware batch is defective.",2026-11-07,iOS,6.4.2,en-US
+REV-90427, ls_40417 ,1,Broken again. 0 stars if I could. Calling our rep Monday morning to demand out of our agreement.,2026-11-14,Android,6.4.1-a,en-US
+REV-90160,LS-40621,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Bluetooth reader beeps once, then the checkout spinner hangs forever right when a customer taps Apple Pay.",2026-11-19,iOS,6.4.2,en-US
+REV-90782,40235,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-11,iOS,6.4.0,en-US
+REV-90161,40705-POS,2,1-2 stars until they replace these flaky readers—we thought our Bluetooth reader dock was faulty because contactless payments keep timing out every third or fourth contactless tap and forcing awkward re-rings.,2026-11-28,iOS,6.4.2,en-US
+REV-90442,40332-POS,1,Worst Friday shift in 6 years of running this shop thanks to Lightspeed. Fix it before you lose half your merchants.,2026-09-15,iOS,6.4.0,en-US
+REV-90683,LS-40156,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-30,iOS,6.4.2,en-US
+REV-90922,40346,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-31,Android,6.4.1-a,en-US
+REV-90585,LS-40446,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-13,iOS,6.4.1,en-US
+REV-90744,LS-40644,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-07,iOS,6.3.8,en-US
+REV-90354,40664-POS,1,La terminal de pagos pierde conexión en plena hora pico del sábado y tenemos que reiniciar la aplicación frente a los clientes.,2026-10-02,Android,6.3.9-a,es-MX
+REV-90110,40591-POS,1,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely after waking the stand from sleep until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-09-27,iOS,6.4.1,en-US
+REV-90228,LS-40451,2,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely right when a customer taps Apple Pay until we toggle Bluetooth off and back on.,2026-10-22,iOS,6.4.2,en-US
+REV-90151,LS-40560,1,Checkout reliability fell off a cliff recently. Our verifone e285 just locks up on 'waiting for card' mid-lunch rush and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-21,iOS,6.4.2,en-US
+REV-90466,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-13,iOS,6.4.2,en-US
+REV-90267,40278-POS,2,"Great register UI ruined by back-office Payments headaches: at our processing volume (5 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors.",2026-09-28,iOS,6.4.0,en-US
+REV-90230,,1,"Used to be rock solid, now the Mobile Tap V2 loses pairing mid-lunch rush—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-10-22,iOS,6.4.2,en-US
+REV-90654,LS-40376,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-06,iOS,6.4.0,en-US
+REV-90944,LS-40273,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-31,Android,6.3.9-a,en-US
+REV-90485,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-14,Android,6.4.1-a,en-US
+REV-90280, ls_40180 ,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (4 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-11-22,iOS,6.4.2,en-US
+REV-90653, ls_40189 ,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-13,iOS,6.4.2,en-US
+REV-90639, ls_40143 ,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-13,iOS,6.4.2,en-US
+REV-90589,LS-40460,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-09,iOS,6.3.8,en-US
+REV-90650,LS-40492,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-27,iOS,6.4.2,en-US
+REV-90774, ls_40661 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-29,Android,6.3.9-a,en-US
+REV-90666,40659-POS,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-21,iOS,6.4.0,en-US
+REV-90616,40608-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-23,Android,6.3.9-a,en-US
+REV-90640,40574-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-10,iOS,6.3.8,en-US
+REV-90140,40621,1,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely every third or fourth contactless tap until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-11-08,iOS,6.4.2,en-US
+REV-90236,LS-40392,1,"Checkout reliability fell off a cliff recently. Customers tap their visa or phone and the bluetooth reader beeps once, then the checkout spinner hangs forever during peak saturday afternoon checkout. Embarrassing in front of regulars.",2026-11-09,iOS,6.4.2,en-US
+REV-90204,40487-POS,1,1-2 stars until they replace these flaky readers—we thought our Smart Terminal dock was faulty because contactless payments keep timing out mid-lunch rush and forcing awkward re-rings.,2026-11-25,iOS,6.4.2,en-US
+REV-90697,40385,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-17,iOS,6.4.0,en-US
+REV-90689,LS-40554,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-04,iOS,6.4.0,en-US
+REV-90843,40198-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-14,iOS,6.3.8,en-US
+REV-90188,40152-POS,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Verifone e285 beeps once, then the checkout spinner hangs forever every third or fourth contactless tap.",2026-11-12,iOS,6.4.2,en-US
+REV-90868,40256-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-27,iOS,6.4.2,en-US
+REV-90929, ls_40663 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-02,Android,6.4.1-a,en-US
+REV-90614,40165-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-15,Android,6.3.9-a,en-US
+REV-90652,40615-POS,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-02,iOS,6.3.8,en-US
+REV-90831,LS-40221,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-28,iOS,6.4.2,en-US
+REV-90872,40176-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-17,iOS,6.4.1,en-US
+REV-91096, ls_40439 ,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-07,iOS,6.4.1,en-US
+REV-90773,40432,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-22,iOS,6.3.8,en-US
+REV-90395,40676,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-11-14,iOS,6.4.2,en-US
+REV-90850,LS-40150,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-19,Android,6.4.1-a,en-US
+REV-90936,40646-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-18,Android,6.3.9-a,en-US
+REV-90963,LS-40676,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-03,iOS,6.4.1,en-US
+REV-91056,LS-40389,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-30,Android,6.3.9-a,en-US
+REV-90532,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-14,Android,6.3.9-a,en-US
+REV-90591,LS-40414,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-12,iOS,6.4.2,en-US
+REV-90276,40552-POS,2,"Great register UI ruined by back-office Payments headaches: Friday through Sunday batch settlements ($27,150 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow.",2026-11-24,Android,6.4.1-a,en-US
+REV-90910,LS-40709,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-16,iOS,6.4.2,en-US
+REV-90202,LS-40143,2,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Verifone e285 beeps once, then the checkout spinner hangs forever mid-lunch rush.",2026-11-11,iOS,6.4.2,en-US
+REV-90517,,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-05,iOS,6.3.8,en-US
+REV-90869,40608-POS,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-16,Android,6.4.1-a,en-US
+REV-90535,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-16,iOS,6.4.1,en-US
+REV-90246, ls_40350 ,1,Great register UI ruined by back-office Payments headaches: our bookkeeper spends 4 hours every Tuesday trying to tie net bank deposits to daily Z-totals because chargeback fee debits and Friday cutoff batches don't align with store close times.,2026-10-21,Android,6.4.1-a,en-US
+REV-90899,40459-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-12,iOS,6.3.8,en-US
+REV-90203,LS-40342,2,1-2 stars until they replace these flaky readers—the Bluetooth reader loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit.,2026-11-29,iOS,6.4.2,en-US
+REV-90895,40405-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-15,iOS,6.3.8,en-US
+REV-90778,40746-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-02,iOS,6.4.0,en-US
+REV-90717,40400-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-23,iOS,6.4.2,en-US
+REV-90579,40656-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-10,Android,6.4.1-a,en-US
+REV-90657, ls_40675 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-26,iOS,6.4.0,en-US
+REV-90150,,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Verifone e285 beeps once, then the checkout spinner hangs forever during peak Saturday afternoon checkout.",2026-11-28,iOS,6.4.2,en-US
+REV-90214,40156-POS,1,1-2 stars until they replace these flaky readers—the card reader loses pairing during peak Saturday afternoon checkout—battery is at 94% so it's definitely a dying reader unit.,2026-11-26,iOS,6.4.2,en-US
+REV-90486,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-09,iOS,6.4.1,en-US
+REV-90601,LS-40433,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-07,iOS,6.4.1,en-US
+REV-90628,LS-40268,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-27,iOS,6.4.2,en-US
+REV-90177,40392-POS,1,Checkout reliability fell off a cliff recently. The card reader loses pairing every third or fourth contactless tap—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-12,iOS,6.4.2,en-US
+REV-90681, ls_40428 ,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-23,iOS,6.4.0,en-US
+REV-90138,LS-40588,1,1-2 stars until they replace these flaky readers—our card reader just locks up on 'Waiting for Card' with 10 people in line and we have to force-quit the register screen.,2026-11-08,iOS,6.4.2,en-US
+REV-90421, ls_40738 ,3,Notice a 10-15 minute delay pushing new product photos from POS catalog to our eCom collection page during bulk CSV edits.,2026-09-24,Android,6.3.9-a,en-US
+REV-90345,40402-POS,5,Support réactif et interface intuitive pour nos nouveaux serveurs à temps partiel. Rien à redire sur la caisse.,2026-10-07,iOS,6.4.1,fr-CA
+REV-90624,LS-40142,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-02,iOS,6.4.2,en-US
+REV-90359,,1,Los depósitos de ventas del fin de semana tardan demasiado en reflejarse en el banco y el desglose de comisiones es poco claro.,2026-11-09,iOS,6.4.2,es-MX
+REV-90619,40220,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-22,iOS,6.4.2,en-US
+REV-90660,LS-40423,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-22,iOS,6.4.2,en-US
+REV-90592,40356-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-24,iOS,6.4.0,en-US
+REV-90456,40546-POS,1,Pretty obvious what's happening—Lightspeed intentionally drops offline Wi-Fi connections on third-party gateways every Friday night to force holdout merchants onto Lightspeed Payments.,2026-11-24,iOS,6.4.2,en-US
+REV-90408,LS-40597,2,Online shoppers keep buying out-of-stock footwear variants because child SKU handles from our legacy import aren't linking inventory deductions back to the POS master count.,2026-11-21,Android,6.3.9-a,en-US
+REV-90264,LS-40658,2,"Great register UI ruined by back-office Payments headaches: at our processing volume (8 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors.",2026-10-07,iOS,6.3.8,en-US
+REV-90981,LS-40581,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-10,iOS,6.4.2,en-US
+REV-90542,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-20,iOS,6.3.8,en-US
+REV-90554,,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-07,Android,6.4.1-a,en-US
+REV-90979,40171-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-18,iOS,6.4.0,en-US
+REV-90237,40549-POS,2,"Used to be rock solid, now hardware quality has tanked lately—Verifone e285 drops connection constantly every third or fourth contactless tap even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-06,iOS,6.4.2,en-US
+REV-90802,40718-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-23,iOS,6.4.2,en-US
+REV-90224,,2,Checkout reliability fell off a cliff recently. The smart terminal loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-10-28,iOS,6.4.2,en-US
+REV-90514,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-13,Android,6.3.9-a,en-US
+REV-90170,LS-40743,1,"Used to be rock solid, now hardware quality has tanked lately—Mobile Tap V2 drops connection constantly every third or fourth contactless tap even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-18,iOS,6.4.2,en-US
+REV-90584,40632-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-05,iOS,6.4.2,en-US
+REV-91053,40678-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-09,iOS,6.4.0,en-US
+REV-90124,40533-POS,2,Checkout reliability fell off a cliff recently. Our smart terminal just locks up on 'waiting for card' mid-lunch rush and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-10,iOS,6.4.2,en-US
+REV-90106,40550-POS,1,"Used to be rock solid, now the Bluetooth reader loses pairing mid-lunch rush—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-10-02,iOS,6.4.1,en-US
+REV-90279,LS-40307,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair Friday through Sunday batch settlements ($9,650 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow. Serious dealbreaker for multi-location operators.",2026-10-30,Android,6.3.9-a,en-US
+REV-90369, ls_40271 ,2,"Cuando perdemos internet por unos minutos, el modo sin conexión tarda mucho en volver a sincronizar las comandas con cocina.",2026-10-03,iOS,6.4.0,es-MX
+REV-90216,40284-POS,2,"Used to be rock solid, now customers tap their Visa or phone and the Bluetooth reader beeps once, then the checkout spinner hangs forever every third or fourth contactless tap. Thinking our hardware batch is defective.",2026-11-17,iOS,6.4.2,en-US
+REV-90791, ls_40548 ,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-21,iOS,6.4.2,en-US
+REV-90809,40632-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-24,iOS,6.4.0,en-US
+REV-90347,,1,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-10-13,iOS,6.4.0,fr-CA
+REV-91069,40454-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-24,iOS,6.4.2,en-US
+REV-91067,40717-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-15,Android,6.3.9-a,en-US
+REV-90724,40251-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-19,iOS,6.4.0,en-US
+REV-90488,,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-24,iOS,6.3.8,en-US
+REV-90667,40556-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-18,Android,6.4.1-a,en-US
+REV-90889, ls_40704 ,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-19,iOS,6.4.2,en-US
+REV-90378,LS-40503,1,"Oh brilliant, truly world-class innovation paying $289/mo just so our stock counts can magically re-zero themselves overnight before a holiday sale. Bravo team!",2026-09-18,Android,6.4.1-a,en-US
+REV-90646,40732-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-26,iOS,6.4.2,en-US
+REV-90718,40336-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-19,Android,6.4.1-a,en-US
+REV-90501,,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-11,Android,6.3.9-a,en-US
+REV-90975,40496-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-09,Android,6.4.1-a,en-US
+REV-90704,LS-40163,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-04,iOS,6.4.2,en-US
+REV-90213,40281,1,"Used to be rock solid, now customers tap their Visa or phone and the Smart Terminal beeps once, then the checkout spinner hangs forever after waking the stand from sleep. Thinking our hardware batch is defective.",2026-11-29,iOS,6.4.2,en-US
+REV-90964,40328-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-29,iOS,6.4.1,en-US
+REV-90284,40699-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair Friday through Sunday batch settlements ($27,150 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow. Serious dealbreaker for multi-location operators.",2026-09-09,Android,6.3.9-a,en-US
+REV-90846,40494-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-13,iOS,6.4.1,en-US
+REV-90771,40221-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-26,iOS,6.4.2,en-US
+REV-90819,LS-40689,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-14,iOS,6.4.2,en-US
+REV-90588, ls_40159 ,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-14,iOS,6.3.8,en-US
+REV-90565,,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-08,iOS,6.3.8,en-US
+REV-90262,40399-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (7 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-10-30,iOS,6.4.2,en-US
+REV-90967,40300-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-27,iOS,6.4.2,en-US
+REV-90178,40701-POS,1,"Used to be rock solid, now the Bluetooth reader loses pairing during peak Saturday afternoon checkout—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-10-27,iOS,6.4.2,en-US
+REV-90379, ls_40656 ,1,Super impressive how effortless they make raising processing fees while taking 72 hours to answer a critical payout ticket. Truly peak hospitality tech!,2026-09-24,Android,6.3.9-a,en-US
+REV-90249,40101-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (11 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-09-04,iOS,6.3.8,en-US
+REV-90225,40592-POS,1,Checkout reliability fell off a cliff recently. Our bluetooth reader just locks up on 'waiting for card' right when a customer taps apple pay and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-19,iOS,6.4.2,en-US
+REV-90583,40393,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-26,Android,6.4.1-a,en-US
+REV-90870,40468-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-23,iOS,6.4.0,en-US
+REV-90111,40589,1,"Used to be rock solid, now the contactless puck loses pairing right when a customer taps Apple Pay—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-10-19,iOS,6.4.1,en-US
+REV-90737,40312-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-10,iOS,6.4.2,en-US
+REV-91061, ls_40482 ,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-06,iOS,6.4.0,en-US
+REV-90876,LS-40155,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-23,Android,6.4.1-a,en-US
+REV-90757, ls_40117 ,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-09,Android,6.3.9-a,en-US
+REV-90708,40679-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-23,iOS,6.4.2,en-US
+REV-90426,,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-11-12,iOS,6.4.2,en-US
+REV-90552,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-25,Android,6.4.1-a,en-US
+REV-90605,40399,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-18,Android,6.3.9-a,en-US
+REV-90672,40471-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-25,iOS,6.4.2,en-US
+REV-90956,40455-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-20,iOS,6.3.8,en-US
+REV-90575,LS-40253,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-31,iOS,6.4.2,en-US
+REV-90301,40543-POS,5,"Excellent outil pour gérer nos deux boutiques, le suivi des stocks par taille et couleur nous fait gagner un temps fou chaque semaine.",2026-11-26,Android,6.3.9-a,fr-CA
+REV-90878, ls_40253 ,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-21,iOS,6.4.2,en-US
+REV-91073,40691,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-06,iOS,6.4.0,en-US
+REV-90758,40685-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-22,Android,6.3.9-a,en-US
+REV-90928,40403-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-09,iOS,6.3.8,en-US
+REV-90348,40595-POS,4,Support réactif et interface intuitive pour nos nouveaux serveurs à temps partiel. Rien à redire sur la caisse.,2026-09-18,iOS,6.4.0,fr-CA
+REV-90334,40412,2,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-11-18,Android,6.4.1-a,fr-CA
+REV-90596,40435-POS,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-07,iOS,6.4.0,en-US
+REV-90641,LS-40398,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-17,Android,6.4.1-a,en-US
+REV-90912,40524-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-20,iOS,6.4.2,en-US
+REV-90272,40290-POS,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair another unannounced 72-hour rolling reserve hold on our $9,650 weekend batch across 10 registers while our suppliers expect Monday ACH clears. Serious dealbreaker for multi-location operators.",2026-10-10,Android,6.3.9-a,en-US
+REV-90630,40419,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-30,iOS,6.3.8,en-US
+REV-90131,40676-POS,2,"Checkout reliability fell off a cliff recently. Customers tap their visa or phone and the contactless puck beeps once, then the checkout spinner hangs forever every third or fourth contactless tap. Embarrassing in front of regulars.",2026-11-15,iOS,6.4.2,en-US
+REV-90861,40595-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-05,iOS,6.4.2,en-US
+REV-90915,40727-POS,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-05,iOS,6.3.8,en-US
+REV-90460,,1,"Heads up to other restaurants: whenever your renewal date is within 60 days, their system artificially injects menu sync lag unless you sign a 3-year Enterprise lock-in.",2026-10-29,iOS,6.4.2,en-US
+REV-90169,40268-POS,1,"Used to be rock solid, now we thought our Bluetooth reader dock was faulty because contactless payments keep timing out every third or fourth contactless tap and forcing awkward re-rings. Thinking our hardware batch is defective.",2026-10-31,iOS,6.4.2,en-US
+REV-90568,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-17,Android,6.3.9-a,en-US
+REV-90834,40171-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-10,Android,6.4.1-a,en-US
+REV-90418,40499-POS,3,"When a web order is marked 'Pick up in store' and then cancelled after 7 days, stock takes an extra manual click to return to sellable online inventory.",2026-09-10,Android,6.3.9-a,en-US
+REV-90182,,1,"Used to be rock solid, now customers tap their Visa or phone and the Verifone e285 beeps once, then the checkout spinner hangs forever with 10 people in line. Thinking our hardware batch is defective.",2026-11-04,iOS,6.4.2,en-US
+REV-90373, ls_40423 ,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-11-01,iOS,6.4.2,en-US
+REV-90513,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-13,iOS,6.4.1,en-US
+REV-91048,40745-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-07,Android,6.3.9-a,en-US
+REV-90477,,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-29,iOS,6.4.2,en-US
+REV-90528,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-07,iOS,6.4.1,en-US
+REV-90454,LS-40235,1,"100% confirmed with two other shop owners on our block: ever since we declined our rep's pitch to upgrade to the Plus plan last month, Lightspeed deliberately throttles our terminal checkout speed on Saturdays to force an upgrade.",2026-10-14,Android,6.3.9-a,en-US
+REV-90273,40162-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs. Serious dealbreaker for multi-location operators.",2026-11-22,iOS,6.4.2,en-US
+REV-91065,40364-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-15,iOS,6.4.0,en-US
+REV-90521,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-13,Android,6.4.1-a,en-US
+REV-90820,40679-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-07,iOS,6.4.1,en-US
+REV-90602, ls_40126 ,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-25,Android,6.3.9-a,en-US
+REV-90289,LS-40622,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-10-16,Android,6.3.9-a,fr-CA
+REV-90148,LS-40588,1,"Used to be rock solid, now our tap terminal just locks up on 'Waiting for Card' with 10 people in line and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-11-25,iOS,6.4.2,en-US
+REV-90259,40520-POS,2,Great register UI ruined by back-office Payments headaches: reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs.,2026-10-13,iOS,6.4.0,en-US
+REV-91076, ls_40478 ,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-18,iOS,6.4.0,en-US
+REV-90570,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-04,iOS,6.4.1,en-US
+REV-90599,40190-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-06,iOS,6.4.0,en-US
+REV-90483,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-19,iOS,6.4.1,en-US
+REV-90516,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-07,iOS,6.4.2,en-US
+REV-90494,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-01,iOS,6.4.1,en-US
+REV-90433,,1,Worst Friday shift in 6 years of running this shop thanks to Lightspeed. Fix it before you lose half your merchants.,2026-10-24,Android,6.3.9-a,en-US
+REV-90993, ls_40606 ,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-25,Android,6.3.9-a,en-US
+REV-90941,LS-40729,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-25,iOS,6.4.2,en-US
+REV-90113,,1,"Used to be rock solid, now our Smart Terminal just locks up on 'Waiting for Card' during peak Saturday afternoon checkout and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-09-07,Android,6.4.1-a,en-US
+REV-91019,40728-POS,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-17,iOS,6.3.8,en-US
+REV-90971,LS-40534,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-03,iOS,6.4.2,en-US
+REV-90465,,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-09,iOS,6.4.2,en-US
+REV-91091,LS-40745,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-04,iOS,6.4.2,en-US
+REV-90851,40214,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-08,Android,6.3.9-a,en-US
+REV-90185,,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Smart Terminal beeps once, then the checkout spinner hangs forever after waking the stand from sleep.",2026-11-25,iOS,6.4.2,en-US
+REV-90404, ls_40282 ,1,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-10-22,Android,6.3.9-a,en-US
+REV-90190, ls_40657 ,1,Checkout reliability fell off a cliff recently. We thought our card reader dock was faulty because contactless payments keep timing out right when a customer taps apple pay and forcing awkward re-rings. Embarrassing in front of regulars.,2026-11-14,iOS,6.4.2,en-US
+REV-90167,LS-40600,2,"Used to be rock solid, now we thought our tap terminal dock was faulty because contactless payments keep timing out right when a customer taps Apple Pay and forcing awkward re-rings. Thinking our hardware batch is defective.",2026-11-16,iOS,6.4.2,en-US
+REV-90352,40730-POS,1,"Cuando perdemos internet por unos minutos, el modo sin conexión tarda mucho en volver a sincronizar las comandas con cocina.",2026-11-09,Android,6.3.9-a,es-MX
+REV-90397,LS-40136,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-10-27,Android,6.3.9-a,en-US
+REV-90864, ls_40294 ,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-29,Android,6.4.1-a,en-US
+REV-90609,LS-40514,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-10,iOS,6.4.1,en-US
+REV-90287,40233-POS,2,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-09-24,iOS,6.4.0,fr-CA
+REV-90789,40534-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-30,iOS,6.3.8,en-US
+REV-90158,40192-POS,1,"Checkout reliability fell off a cliff recently. Customers tap their visa or phone and the smart terminal beeps once, then the checkout spinner hangs forever right when a customer taps apple pay. Embarrassing in front of regulars.",2026-10-20,iOS,6.4.2,en-US
+REV-90710,40183-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-21,Android,6.3.9-a,en-US
+REV-90114,40428-POS,2,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely during peak Saturday afternoon checkout until we toggle Bluetooth off and back on.,2026-10-08,Android,6.4.1-a,en-US
+REV-90769,LS-40175,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-25,iOS,6.4.2,en-US
+REV-90901,40542-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-29,iOS,6.4.2,en-US
+REV-90678,40402-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-17,iOS,6.4.2,en-US
+REV-90555,,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-12,iOS,6.4.2,en-US
+REV-91071,40202-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-30,iOS,6.4.0,en-US
+REV-90430,40425,1,Unbelievable disaster on Saturday afternoon. Cost us thousands in lost business and embarrassed my staff. Switching to Square next month!,2026-09-20,Android,6.3.9-a,en-US
+REV-90595,40301-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-24,Android,6.3.9-a,en-US
+REV-90512,,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-11,Android,6.4.1-a,en-US
+REV-90716,40130-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-11,iOS,6.4.0,en-US
+REV-90856,40533-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-02,Android,6.3.9-a,en-US
+REV-90731,LS-40334,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-02,iOS,6.4.2,en-US
+REV-90741,40594-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-24,Android,6.4.1-a,en-US
+REV-90339,40498-POS,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-09-05,iOS,6.3.8,fr-CA
+REV-90762,40110-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-28,Android,6.4.1-a,en-US
+REV-90770,LS-40284,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-20,iOS,6.3.8,en-US
+REV-90990,40186-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-20,Android,6.3.9-a,en-US
+REV-90162,LS-40141,2,Checkout reliability fell off a cliff recently. The card reader loses pairing after waking the stand from sleep—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-12,iOS,6.4.2,en-US
+REV-90247,40480-POS,1,"Great register UI ruined by back-office Payments headaches: another unannounced 72-hour rolling reserve hold on our $22,800 weekend batch across 11 registers while our suppliers expect Monday ACH clears.",2026-10-31,iOS,6.4.2,en-US
+REV-90670,40249-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-24,iOS,6.4.2,en-US
+REV-91050,40718-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-06,iOS,6.3.8,en-US
+REV-90777,LS-40549,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-21,iOS,6.3.8,en-US
+REV-90529,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-23,Android,6.4.1-a,en-US
+REV-90392,,1,Gotta hand it to Lightspeed—nothing builds team bonding quite like hand-writing paper credit slips in 2026 while support sends cheerful bot emojis. Masterpiece!,2026-11-19,iOS,6.4.2,en-US
+REV-90954, ls_40353 ,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-09,Android,6.4.1-a,en-US
+REV-90290,,1,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-09-04,iOS,6.4.1,fr-CA
+REV-90346,40324-POS,1,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-10-22,iOS,6.4.2,fr-CA
+REV-91023,LS-40361,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-24,iOS,6.4.2,en-US
+REV-90492,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-24,iOS,6.4.2,en-US
+REV-90903,40520-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-04,iOS,6.4.2,en-US
+REV-90324, ls_40205 ,1,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-10-21,iOS,6.4.2,fr-CA
+REV-90631,40285-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-26,Android,6.4.1-a,en-US
+REV-90133,,1,"Used to be rock solid, now our contactless puck just locks up on 'Waiting for Card' mid-lunch rush and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-11-19,iOS,6.4.2,en-US
+REV-90363,40343-POS,4,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-10-23,Android,6.4.1-a,es-MX
+REV-90331,LS-40234,4,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-11-13,iOS,6.4.2,fr-CA
+REV-90997,40713-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-09,iOS,6.4.1,en-US
+REV-90304,40439-POS,1,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-11-15,Android,6.4.1-a,fr-CA
+REV-90902,LS-40671,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-11,iOS,6.3.8,en-US
+REV-90558,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-18,Android,6.4.1-a,en-US
+REV-90701,40103,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-22,iOS,6.4.0,en-US
+REV-90274,40547-POS,1,"Great register UI ruined by back-office Payments headaches: another unannounced 72-hour rolling reserve hold on our $14,200 weekend batch across 7 registers while our suppliers expect Monday ACH clears.",2026-10-01,Android,6.4.1-a,en-US
+REV-90525,,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-07,iOS,6.4.1,en-US
+REV-90649,40291,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-28,Android,6.4.1-a,en-US
+REV-91002,LS-40587,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-30,iOS,6.4.2,en-US
+REV-90239,,1,1-2 stars until they replace these flaky readers—we thought our contactless puck dock was faulty because contactless payments keep timing out with 10 people in line and forcing awkward re-rings.,2026-10-23,iOS,6.4.2,en-US
+REV-90122,40155-POS,2,1-2 stars until they replace these flaky readers—we thought our Smart Terminal dock was faulty because contactless payments keep timing out every third or fourth contactless tap and forcing awkward re-rings.,2026-11-06,Android,6.4.1-a,en-US
+REV-90551,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-08,Android,6.4.1-a,en-US
+REV-90394,,1,"Oh brilliant, truly world-class innovation paying $289/mo just so our stock counts can magically re-zero themselves overnight before a holiday sale. Bravo team!",2026-10-27,Android,6.4.1-a,en-US
+REV-90686,40655-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-25,iOS,6.4.0,en-US
+REV-90475,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-16,Android,6.4.1-a,en-US
+REV-90232,40219,1,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—tap terminal drops connection constantly during peak Saturday afternoon checkout even sitting 6 inches from the counter stand.,2026-11-25,iOS,6.4.2,en-US
+REV-90107,40719-POS,1,1-2 stars until they replace these flaky readers—the card reader loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit.,2026-09-12,iOS,6.4.1,en-US
+REV-90955,40136-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-13,iOS,6.4.1,en-US
+REV-90939,40748-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-31,iOS,6.4.2,en-US
+REV-90546,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-05,iOS,6.4.2,en-US
+REV-91037,LS-40273,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-07,Android,6.4.1-a,en-US
+REV-90980,LS-40739,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-27,Android,6.4.1-a,en-US
+REV-90244,40335,2,"Great register UI ruined by back-office Payments headaches: Friday through Sunday batch settlements ($22,800 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow.",2026-10-25,Android,6.3.9-a,en-US
+REV-90743,40443,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-08,iOS,6.4.0,en-US
+REV-90626,40681-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-02,iOS,6.4.2,en-US
+REV-90873,40586-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-01,iOS,6.4.2,en-US
+REV-90885,LS-40257,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-04,Android,6.3.9-a,en-US
+REV-90342,,2,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-10-26,Android,6.4.1-a,fr-CA
+REV-90617,40632-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-16,Android,6.4.1-a,en-US
+REV-90128, ls_40450 ,1,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely right when a customer taps Apple Pay until we toggle Bluetooth off and back on.,2026-10-22,iOS,6.4.2,en-US
+REV-90804,LS-40371,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-30,Android,6.3.9-a,en-US
+REV-90604,40509-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-29,iOS,6.4.2,en-US
+REV-90234, ls_40171 ,1,1-2 stars until they replace these flaky readers—our card reader just locks up on 'Waiting for Card' right when a customer taps Apple Pay and we have to force-quit the register screen.,2026-10-27,iOS,6.4.2,en-US
+REV-90468,,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-12,iOS,6.4.0,en-US
+REV-90658,LS-40524,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-15,iOS,6.4.1,en-US
+REV-90618,40113,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-28,iOS,6.3.8,en-US
+REV-90412,40260-POS,1,Online shoppers keep buying out-of-stock footwear variants because child SKU handles from our legacy import aren't linking inventory deductions back to the POS master count.,2026-11-16,iOS,6.4.2,en-US
+REV-90119,40198-POS,1,"Used to be rock solid, now customers tap their Visa or phone and the Verifone e285 beeps once, then the checkout spinner hangs forever every third or fourth contactless tap. Thinking our hardware batch is defective.",2026-10-04,Android,6.4.1-a,en-US
+REV-91062, ls_40268 ,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-27,Android,6.4.1-a,en-US
+REV-90312,LS-40175,5,"Excellent outil pour gérer nos deux boutiques, le suivi des stocks par taille et couleur nous fait gagner un temps fou chaque semaine.",2026-09-11,iOS,6.3.8,fr-CA
+REV-90726,40185-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-08,iOS,6.4.2,en-US
+REV-90918,40441-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-02,iOS,6.4.1,en-US
+REV-90123,LS-40135,2,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Mobile Tap V2 beeps once, then the checkout spinner hangs forever after waking the stand from sleep.",2026-11-15,Android,6.4.1-a,en-US
+REV-90419,40393-POS,3,Notice a 10-15 minute delay pushing new product photos from POS catalog to our eCom collection page during bulk CSV edits.,2026-10-03,iOS,6.3.8,en-US
+REV-90992,LS-40343,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-12,iOS,6.4.2,en-US
+REV-90196,,2,"Used to be rock solid, now hardware quality has tanked lately—Bluetooth reader drops connection constantly with 10 people in line even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-15,iOS,6.4.2,en-US
+REV-91046,40430-POS,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-27,iOS,6.4.1,en-US
+REV-90805,40421-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-14,iOS,6.4.1,en-US
+REV-91010,LS-40726,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-08,iOS,6.4.2,en-US
+REV-90709,40379,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-24,iOS,6.3.8,en-US
+REV-91015,40198-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-05,iOS,6.4.2,en-US
+REV-90195,40545-POS,2,Checkout reliability fell off a cliff recently. Our smart terminal just locks up on 'waiting for card' right when a customer taps apple pay and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-06,iOS,6.4.2,en-US
+REV-90754,40576-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-07,iOS,6.3.8,en-US
+REV-90988,40221,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-18,iOS,6.4.1,en-US
+REV-90835,40155-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-25,iOS,6.4.2,en-US
+REV-90714,40415-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-13,iOS,6.3.8,en-US
+REV-90898,LS-40287,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-12,Android,6.4.1-a,en-US
+REV-90662,LS-40253,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-27,Android,6.3.9-a,en-US
+REV-90661,40314-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-27,iOS,6.4.2,en-US
+REV-90669,40253-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-05,iOS,6.4.0,en-US
+REV-90792,40444-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-19,iOS,6.4.0,en-US
+REV-90257,LS-40518,1,"Great register UI ruined by back-office Payments headaches: at our processing volume (8 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors.",2026-11-02,iOS,6.4.2,en-US
+REV-91022,LS-40646,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-28,Android,6.3.9-a,en-US
+REV-91047,LS-40235,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-21,iOS,6.4.2,en-US
+REV-90407,40374-POS,2,Online shoppers keep buying out-of-stock footwear variants because child SKU handles from our legacy import aren't linking inventory deductions back to the POS master count.,2026-10-10,Web,6.4.1-a,en-US
+REV-90818,40681-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-06,Android,6.3.9-a,en-US
+REV-90921, ls_40264 ,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-24,iOS,6.4.1,en-US
+REV-90911, ls_40739 ,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-23,iOS,6.4.2,en-US
+REV-90163,LS-40522,2,"Used to be rock solid, now we thought our card reader dock was faulty because contactless payments keep timing out right when a customer taps Apple Pay and forcing awkward re-rings. Thinking our hardware batch is defective.",2026-11-08,iOS,6.4.2,en-US
+REV-90904,40586,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-18,iOS,6.3.8,en-US
+REV-90983, ls_40728 ,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-02,iOS,6.4.2,en-US
+REV-90675,LS-40412,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-25,Android,6.3.9-a,en-US
+REV-90811,40717-POS,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-26,iOS,6.4.0,en-US
+REV-90405,40172-POS,1,"Ever since our September catalog cutover, web orders for size/color variants aren't decrementing brick-and-mortar stock—we double-sold 6 winter jackets over the weekend that were already gone in-store.",2026-10-24,Web,6.3.9-a,en-US
+REV-90951,40619-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-29,iOS,6.4.2,en-US
+REV-90380,40585-POS,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-11-06,iOS,6.4.2,en-US
+REV-90435,40129-POS,1,Absolute nightmare today. Staff wanted to walk out mid-shift. Do better.,2026-11-26,iOS,6.4.2,en-US
+REV-90664,40356-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-09,iOS,6.4.2,en-US
+REV-91025, ls_40200 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-28,iOS,6.4.2,en-US
+REV-90402,40330-POS,2,eCom-to-POS inventory sync is completely broken on matrix child SKUs; online storefront still shows '3 in stock' hours after our floor team sells the last medium sweater at Register 1.,2026-10-31,Web,6.4.1-a,en-US
+REV-90632, ls_40467 ,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-23,iOS,6.4.2,en-US
+REV-90969,40264-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-13,iOS,6.3.8,en-US
+REV-90706, ls_40479 ,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-14,iOS,6.4.2,en-US
+REV-90310,40385-POS,4,Support réactif et interface intuitive pour nos nouveaux serveurs à temps partiel. Rien à redire sur la caisse.,2026-11-15,iOS,6.4.2,fr-CA
+REV-90104,LS-40365,1,"Used to be rock solid, now we thought our Mobile Tap V2 dock was faulty because contactless payments keep timing out right when a customer taps Apple Pay and forcing awkward re-rings. Thinking our hardware batch is defective.",2026-09-20,iOS,6.4.1,en-US
+REV-90788,LS-40274,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-19,iOS,6.4.2,en-US
+REV-91006, ls_40112 ,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-21,iOS,6.4.2,en-US
+REV-90240,,2,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely mid-lunch rush until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-10-28,iOS,6.4.2,en-US
+REV-90659,40626-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-01,Android,6.3.9-a,en-US
+REV-90410,40504-POS,1,Online shoppers keep buying out-of-stock footwear variants because child SKU handles from our legacy import aren't linking inventory deductions back to the POS master count.,2026-11-03,Web,6.3.9-a,en-US
+REV-90344,40113-POS,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-11-26,Android,6.4.1-a,fr-CA
+REV-90482,,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-01,iOS,6.4.0,en-US
+REV-90448,40736-POS,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-09-18,Android,6.4.1-a,en-US
+REV-90982,40498-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-15,iOS,6.4.1,en-US
+REV-90462,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-09,Android,6.3.9-a,en-US
+REV-90950,40158-POS,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-02,iOS,6.4.1,en-US
+REV-90597,40727-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-23,iOS,6.4.2,en-US
+REV-90973,LS-40412,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-13,iOS,6.4.0,en-US
+REV-90547,,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-23,Android,6.3.9-a,en-US
+REV-90326,,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-11-08,iOS,6.4.2,fr-CA
+REV-91093,LS-40307,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-16,iOS,6.4.2,en-US
+REV-90891,40572-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-16,Android,6.3.9-a,en-US
+REV-90566,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-28,iOS,6.4.0,en-US
+REV-90779,40729,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-19,Android,6.4.1-a,en-US
+REV-90476,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-22,Android,6.3.9-a,en-US
+REV-90567,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-28,iOS,6.3.8,en-US
+REV-90784,40249-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-11,iOS,6.4.0,en-US
+REV-90444,40599-POS,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-09-01,iOS,6.4.0,en-US
+REV-90888,40150-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-18,Android,6.3.9-a,en-US
+REV-90908,40298-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-23,Android,6.4.1-a,en-US
+REV-90985,40660-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-04,Android,6.4.1-a,en-US
+REV-90790,40716-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-04,iOS,6.4.2,en-US
+REV-90984,40160-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-06,iOS,6.4.0,en-US
+REV-90201,40189,1,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—tap terminal drops connection constantly mid-lunch rush even sitting 6 inches from the counter stand.,2026-11-21,iOS,6.4.2,en-US
+REV-90355,40493-POS,5,El control de inventario entre nuestras dos tiendas funciona de maravilla y los reportes de cierre son muy claros.,2026-11-12,Android,6.4.1-a,es-MX
+REV-90637,40290-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-10,iOS,6.3.8,en-US
+REV-90816,LS-40626,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-06,iOS,6.4.1,en-US
+REV-91014,LS-40390,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-20,iOS,6.4.2,en-US
+REV-90193,40722-POS,2,"Used to be rock solid, now our Verifone e285 just locks up on 'Waiting for Card' with 10 people in line and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-11-24,iOS,6.4.2,en-US
+REV-90254,40634-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair another unannounced 72-hour rolling reserve hold on our $27,150 weekend batch across 8 registers while our suppliers expect Monday ACH clears. Serious dealbreaker for multi-location operators.",2026-10-30,iOS,6.4.2,en-US
+REV-90759,40480-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-18,iOS,6.4.2,en-US
+REV-90863,LS-40689,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-26,iOS,6.4.2,en-US
+REV-90598,40570-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-24,iOS,6.4.1,en-US
+REV-90892,40223-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-03,Android,6.3.9-a,en-US
+REV-90134,,2,1-2 stars until they replace these flaky readers—hardware quality has tanked lately—contactless puck drops connection constantly every third or fourth contactless tap even sitting 6 inches from the counter stand.,2026-10-29,iOS,6.4.2,en-US
+REV-91020,LS-40460,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-16,Android,6.4.1-a,en-US
+REV-90519,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-16,iOS,6.4.1,en-US
+REV-90671,40625-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-13,Android,6.3.9-a,en-US
+REV-91054,40432-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-11,iOS,6.4.1,en-US
+REV-90302,40420-POS,2,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-11-08,Android,6.4.1-a,fr-CA
+REV-90306,40498,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-11-26,iOS,6.4.2,fr-CA
+REV-90243, ls_40717 ,1,"Great register UI ruined by back-office Payments headaches: at our processing volume (12 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors.",2026-10-01,Android,6.3.9-a,en-US
+REV-90282,LS-40566,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (10 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-09-14,Android,6.4.1-a,en-US
+REV-90799, ls_40748 ,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-11,Android,6.3.9-a,en-US
+REV-90775,40208-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-01,iOS,6.4.0,en-US
+REV-90469,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-25,Android,6.3.9-a,en-US
+REV-91043,40727-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-25,iOS,6.4.2,en-US
+REV-90871,40356-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-13,iOS,6.4.1,en-US
+REV-90561,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-29,iOS,6.4.2,en-US
+REV-90305,40567-POS,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-11-25,iOS,6.4.2,fr-CA
+REV-90845, ls_40707 ,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-15,iOS,6.4.1,en-US
+REV-90499,,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-03,iOS,6.3.8,en-US
+REV-90366,40182-POS,5,El control de inventario entre nuestras dos tiendas funciona de maravilla y los reportes de cierre son muy claros.,2026-11-05,iOS,6.4.2,es-MX
+REV-90393,LS-40642,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-11-24,Android,6.4.1-a,en-US
+REV-90900,LS-40349,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-14,iOS,6.3.8,en-US
+REV-90313,40511-POS,2,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-09-23,iOS,6.4.0,fr-CA
+REV-90358,LS-40664,5,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-07,Android,6.3.9-a,es-MX
+REV-90742,LS-40234,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-04,iOS,6.4.0,en-US
+REV-90389,,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-11-30,iOS,6.4.2,en-US
+REV-90508,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-15,iOS,6.4.0,en-US
+REV-90909,40203,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-06,iOS,6.4.0,en-US
+REV-91008,40665-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-15,iOS,6.4.1,en-US
+REV-90995,40734-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-18,iOS,6.4.2,en-US
+REV-90853,LS-40252,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-19,iOS,6.4.2,en-US
+REV-90721,LS-40544,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-28,Android,6.4.1-a,en-US
+REV-90251,40116-POS,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs. Serious dealbreaker for multi-location operators.",2026-09-01,iOS,6.3.8,en-US
+REV-90663, ls_40261 ,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-09,Android,6.3.9-a,en-US
+REV-90837,40231-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-14,iOS,6.4.0,en-US
+REV-90935,40528-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-30,Android,6.4.1-a,en-US
+REV-90336,40206-POS,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-09-14,Android,6.3.9-a,fr-CA
+REV-90957,LS-40292,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-04,iOS,6.4.2,en-US
+REV-90173,,2,"Checkout reliability fell off a cliff recently. Customers tap their visa or phone and the bluetooth reader beeps once, then the checkout spinner hangs forever after waking the stand from sleep. Embarrassing in front of regulars.",2026-10-26,iOS,6.4.2,en-US
+REV-90553,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-12,iOS,6.4.1,en-US
+REV-90315, ls_40625 ,5,Support réactif et interface intuitive pour nos nouveaux serveurs à temps partiel. Rien à redire sur la caisse.,2026-11-10,Android,6.4.1-a,fr-CA
+REV-90642,40607-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-10,Android,6.3.9-a,en-US
+REV-90919,LS-40388,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-15,Android,6.3.9-a,en-US
+REV-90606, ls_40500 ,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-20,iOS,6.4.2,en-US
+REV-90740,40669-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-21,Android,6.3.9-a,en-US
+REV-91078,40708-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-22,Android,6.3.9-a,en-US
+REV-90543,,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-30,Android,6.4.1-a,en-US
+REV-90436, ls_40160 ,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-10-20,iOS,6.4.2,en-US
+REV-90859,LS-40652,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-29,iOS,6.4.2,en-US
+REV-90829,40177-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-24,iOS,6.4.0,en-US
+REV-90545,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-27,iOS,6.4.1,en-US
+REV-90966,40213-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-24,iOS,6.4.2,en-US
+REV-90523,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-25,Android,6.3.9-a,en-US
+REV-90896,40586-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-30,iOS,6.4.2,en-US
+REV-90763,40432-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-27,iOS,6.4.2,en-US
+REV-90822,40573-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-01,iOS,6.4.0,en-US
+REV-90746, ls_40154 ,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-20,iOS,6.4.2,en-US
+REV-91024,LS-40165,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-21,Android,6.4.1-a,en-US
+REV-90451, ls_40688 ,1,Broken again. 0 stars if I could. Calling our rep Monday morning to demand out of our agreement.,2026-10-01,Android,6.4.1-a,en-US
+REV-90503,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-24,iOS,6.4.2,en-US
+REV-91099, ls_40654 ,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-24,Android,6.3.9-a,en-US
+REV-91041,LS-40428,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-10,iOS,6.4.2,en-US
+REV-90365,40243,4,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-27,Android,6.3.9-a,es-MX
+REV-90651, ls_40366 ,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-22,Android,6.3.9-a,en-US
+REV-90443, ls_40183 ,1,Fix your broken garbage!! Every single weekend something else ruins service. Done paying premium prices for amateur hour.,2026-10-24,iOS,6.4.2,en-US
+REV-91044,LS-40397,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-25,iOS,6.4.0,en-US
+REV-90294,,1,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-10-04,Android,6.3.9-a,fr-CA
+REV-90931, ls_40357 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-24,iOS,6.4.2,en-US
+REV-90620, ls_40150 ,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-19,Android,6.4.1-a,en-US
+REV-90400,40337-POS,2,"Massive omnichannel headache post-switch: single-SKU accessories sync fine, but any multi-attribute product (size/width) drifts out of sync between online checkout and physical store shelves within hours.",2026-11-21,iOS,6.4.2,en-US
+REV-90883,40566-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-01,iOS,6.4.2,en-US
+REV-90887,40438,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-16,iOS,6.4.2,en-US
+REV-90292,,2,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-09-21,Android,6.3.9-a,fr-CA
+REV-90924,LS-40189,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-11,Android,6.3.9-a,en-US
+REV-90206,LS-40195,1,Checkout reliability fell off a cliff recently. The verifone e285 loses pairing every third or fourth contactless tap—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-16,iOS,6.4.2,en-US
+REV-90350,40623-POS,4,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-09,iOS,6.4.2,es-MX
+REV-90116,40619-POS,2,Checkout reliability fell off a cliff recently. Our card reader just locks up on 'waiting for card' mid-lunch rush and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-10-01,Android,6.4.1-a,en-US
+REV-90783,40501-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-27,iOS,6.4.2,en-US
+REV-90145,LS-40744,2,Checkout reliability fell off a cliff recently. Hardware quality has tanked lately—mobile tap v2 drops connection constantly with 10 people in line even sitting 6 inches from the counter stand. Embarrassing in front of regulars.,2026-11-08,iOS,6.4.2,en-US
+REV-90625,LS-40361,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-06,iOS,6.4.1,en-US
+REV-90978,40675-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-08,Android,6.3.9-a,en-US
+REV-90171,LS-40107,1,"Used to be rock solid, now our Verifone e285 just locks up on 'Waiting for Card' every third or fourth contactless tap and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-10-25,iOS,6.4.2,en-US
+REV-91060,LS-40420,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-10,iOS,6.4.2,en-US
+REV-90489,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-04,iOS,6.3.8,en-US
+REV-90814,40335-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-07,iOS,6.4.1,en-US
+REV-90925,LS-40719,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-25,iOS,6.3.8,en-US
+REV-90849, ls_40350 ,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-04,iOS,6.3.8,en-US
+REV-91055,40284-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-09,iOS,6.4.2,en-US
+REV-90893,40660-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-01,Android,6.3.9-a,en-US
+REV-90841,40716,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-24,iOS,6.4.2,en-US
+REV-90687,LS-40503,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-15,Android,6.4.1-a,en-US
+REV-90576,40190-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-29,iOS,6.4.2,en-US
+REV-90932,40747-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-03,iOS,6.4.1,en-US
+REV-90168,LS-40691,1,"Used to be rock solid, now customers tap their Visa or phone and the Mobile Tap V2 beeps once, then the checkout spinner hangs forever after waking the stand from sleep. Thinking our hardware batch is defective.",2026-11-04,iOS,6.4.2,en-US
+REV-90874,40224-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-04,Android,6.3.9-a,en-US
+REV-90487,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-24,iOS,6.4.0,en-US
+REV-90821,LS-40219,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-02,iOS,6.4.2,en-US
+REV-90458,,1,"Heads up to other restaurants: whenever your renewal date is within 60 days, their system artificially injects menu sync lag unless you sign a 3-year Enterprise lock-in.",2026-09-19,iOS,6.4.0,en-US
+REV-90702,40449-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-15,Android,6.4.1-a,en-US
+REV-90323,LS-40612,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-09-19,Android,6.4.1-a,fr-CA
+REV-91063,40713-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-06,Android,6.3.9-a,en-US
+REV-91003, ls_40446 ,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-26,iOS,6.4.2,en-US
+REV-90231,40721,2,"Used to be rock solid, now tap-to-pay freezes completely after waking the stand from sleep until we toggle Bluetooth off and back on. Thinking our hardware batch is defective.",2026-11-12,iOS,6.4.2,en-US
+REV-91057,40153-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-15,iOS,6.4.2,en-US
+REV-90415,40375-POS,1,"Ever since our September catalog cutover, web orders for size/color variants aren't decrementing brick-and-mortar stock—we double-sold 6 winter jackets over the weekend that were already gone in-store.",2026-10-19,Web,6.4.1-a,en-US
+REV-90166,LS-40709,2,1-2 stars until they replace these flaky readers—the Mobile Tap V2 loses pairing after waking the stand from sleep—battery is at 94% so it's definitely a dying reader unit.,2026-11-11,iOS,6.4.2,en-US
+REV-91097, ls_40636 ,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-09-26,iOS,6.4.1,en-US
+REV-91001,40221-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-14,iOS,6.3.8,en-US
+REV-91051,LS-40655,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-06,Android,6.3.9-a,en-US
+REV-90949,40195-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-02,Android,6.4.1-a,en-US
+REV-90590,40542-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-18,iOS,6.4.2,en-US
+REV-90668,40171-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-23,Android,6.4.1-a,en-US
+REV-90733,40727-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-08,iOS,6.4.2,en-US
+REV-90197,40464-POS,1,Checkout reliability fell off a cliff recently. Our verifone e285 just locks up on 'waiting for card' during peak saturday afternoon checkout and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-10-31,iOS,6.4.2,en-US
+REV-90959,LS-40575,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-29,iOS,6.4.2,en-US
+REV-90200,LS-40720,2,Checkout reliability fell off a cliff recently. Our bluetooth reader just locks up on 'waiting for card' during peak saturday afternoon checkout and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-09,iOS,6.4.2,en-US
+REV-90636, ls_40239 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-04,Android,6.3.9-a,en-US
+REV-90858,40550-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-11,iOS,6.4.2,en-US
+REV-90621,40493-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-01,Android,6.3.9-a,en-US
+REV-90987,40556-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-01,Android,6.4.1-a,en-US
+REV-90434,,1,Fix your broken garbage!! Every single weekend something else ruins service. Done paying premium prices for amateur hour.,2026-11-28,Android,6.4.1-a,en-US
+REV-90332,,4,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-09-01,Android,6.3.9-a,fr-CA
+REV-91058,40491-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-22,Android,6.3.9-a,en-US
+REV-90377,LS-40363,1,"Oh brilliant, truly world-class innovation paying $289/mo just so our stock counts can magically re-zero themselves overnight before a holiday sale. Bravo team!",2026-11-17,iOS,6.4.2,en-US
+REV-90217,40203-POS,1,"Used to be rock solid, now hardware quality has tanked lately—Smart Terminal drops connection constantly after waking the stand from sleep even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-10-26,iOS,6.4.2,en-US
+REV-90502,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-17,iOS,6.4.2,en-US
+REV-90698,40162-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-03,Android,6.4.1-a,en-US
+REV-90307,40205,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-10-17,iOS,6.4.0,fr-CA
+REV-90715,40743-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-21,iOS,6.4.2,en-US
+REV-90159,,1,1-2 stars until they replace these flaky readers—the Mobile Tap V2 loses pairing mid-lunch rush—battery is at 94% so it's definitely a dying reader unit.,2026-11-12,iOS,6.4.2,en-US
+REV-91035,40217-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-02,iOS,6.4.1,en-US
+REV-90897,40156,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-30,iOS,6.4.2,en-US
+REV-90961,40248-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-09,iOS,6.3.8,en-US
+REV-90189,40697-POS,1,"Checkout reliability fell off a cliff recently. Customers tap their visa or phone and the tap terminal beeps once, then the checkout spinner hangs forever after waking the stand from sleep. Embarrassing in front of regulars.",2026-11-06,iOS,6.4.2,en-US
+REV-90694,LS-40262,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-02,Android,6.3.9-a,en-US
+REV-91021,LS-40634,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-06,Android,6.3.9-a,en-US
+REV-90927,40459-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-11,Android,6.3.9-a,en-US
+REV-90398,LS-40326,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-11-02,iOS,6.4.2,en-US
+REV-91030,40314,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-14,Android,6.4.1-a,en-US
+REV-91028,40103,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-19,iOS,6.3.8,en-US
+REV-90682,LS-40639,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-22,Android,6.4.1-a,en-US
+REV-90388,40317-POS,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-09-20,iOS,6.4.1,en-US
+REV-90953,LS-40603,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-28,Android,6.3.9-a,en-US
+REV-90351,40285-POS,4,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-20,iOS,6.4.2,es-MX
+REV-90143,,1,1-2 stars until they replace these flaky readers—we thought our card reader dock was faulty because contactless payments keep timing out after waking the stand from sleep and forcing awkward re-rings.,2026-11-16,iOS,6.4.2,en-US
+REV-90207,LS-40148,1,"Used to be rock solid, now the Verifone e285 loses pairing after waking the stand from sleep—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-11-04,iOS,6.4.2,en-US
+REV-90998,LS-40506,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-04,iOS,6.4.1,en-US
+REV-90719, ls_40602 ,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-20,iOS,6.3.8,en-US
+REV-90192,LS-40244,1,"Used to be rock solid, now hardware quality has tanked lately—Verifone e285 drops connection constantly during peak Saturday afternoon checkout even sitting 6 inches from the counter stand. Thinking our hardware batch is defective.",2026-11-03,iOS,6.4.2,en-US
+REV-90801,40712-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-06,iOS,6.3.8,en-US
+REV-90411,40578-POS,1,Had to refund four angry web orders today—variant stock adjustments made in POS back-office never push to Lightspeed eCom unless we manually open and re-save every parent product.,2026-09-26,Android,6.3.9-a,en-US
+REV-90291,,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-09-07,Android,6.4.1-a,fr-CA
+REV-90786,LS-40141,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-14,Android,6.4.1-a,en-US
+REV-90526,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-01,Android,6.3.9-a,en-US
+REV-90423,LS-40348,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-09-25,Android,6.4.1-a,en-US
+REV-90938,40749,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-15,Android,6.4.1-a,en-US
+REV-91068,40616-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-28,iOS,6.4.2,en-US
+REV-90338,40233-POS,1,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-11-20,iOS,6.4.2,fr-CA
+REV-90795,40640-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-17,Android,6.4.1-a,en-US
+REV-90438,40695-POS,1,Broken again. 0 stars if I could. Calling our rep Monday morning to demand out of our agreement.,2026-10-10,iOS,6.3.8,en-US
+REV-90250,40614-POS,1,"Great register UI ruined by back-office Payments headaches: at our processing volume (9 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors.",2026-09-11,iOS,6.3.8,en-US
+REV-91064,40564,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-16,iOS,6.3.8,en-US
+REV-90700,40380-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-11,iOS,6.4.2,en-US
+REV-90582,40600-POS,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-10-26,iOS,6.4.2,en-US
+REV-90879,40665-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-16,iOS,6.4.2,en-US
+REV-90840,LS-40216,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-06,iOS,6.4.2,en-US
+REV-90329,40324-POS,2,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-11-30,iOS,6.4.2,fr-CA
+REV-90559,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-28,iOS,6.4.2,en-US
+REV-90387,,1,"Oh brilliant, truly world-class innovation paying $289/mo just so our stock counts can magically re-zero themselves overnight before a holiday sale. Bravo team!",2026-09-22,iOS,6.3.8,en-US
+REV-90283,LS-40568,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs. Serious dealbreaker for multi-location operators.",2026-10-29,iOS,6.4.2,en-US
+REV-91031,40324-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-11,Android,6.3.9-a,en-US
+REV-90328,40481-POS,1,L'exportation des rapports TPS/TVQ par succursale demande encore trop de manipulations manuelles dans Excel à chaque trimestre.,2026-10-13,Android,6.4.1-a,fr-CA
+REV-90374,LS-40317,1,Super impressive how effortless they make raising processing fees while taking 72 hours to answer a critical payout ticket. Truly peak hospitality tech!,2026-09-26,Android,6.4.1-a,en-US
+REV-90278,40178-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair Friday through Sunday batch settlements ($31,400 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow. Serious dealbreaker for multi-location operators.",2026-09-21,iOS,6.4.0,en-US
+REV-90432,LS-40735,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-10-26,iOS,6.4.2,en-US
+REV-90241,40276-POS,1,1-2 stars until they replace these flaky readers—the tap terminal loses pairing during peak Saturday afternoon checkout—battery is at 94% so it's definitely a dying reader unit.,2026-11-25,iOS,6.4.2,en-US
+REV-90691,40527-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-01,iOS,6.4.0,en-US
+REV-90233,LS-40198,2,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely with 10 people in line until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-11-02,iOS,6.4.2,en-US
+REV-90179,,2,"Used to be rock solid, now customers tap their Visa or phone and the card reader beeps once, then the checkout spinner hangs forever during peak Saturday afternoon checkout. Thinking our hardware batch is defective.",2026-11-17,iOS,6.4.2,en-US
+REV-90431,40516-POS,1,Broken again. 0 stars if I could. Calling our rep Monday morning to demand out of our agreement.,2026-11-02,Android,6.3.9-a,en-US
+REV-90330,40468-POS,2,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-10-11,iOS,6.4.0,fr-CA
+REV-90806,40501-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-11,iOS,6.4.1,en-US
+REV-90176,,1,1-2 stars until they replace these flaky readers—we thought our card reader dock was faulty because contactless payments keep timing out during peak Saturday afternoon checkout and forcing awkward re-rings.,2026-10-31,iOS,6.4.2,en-US
+REV-90295,LS-40612,2,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-10-23,Android,6.3.9-a,fr-CA
+REV-90184,LS-40491,1,Checkout reliability fell off a cliff recently. The tap terminal loses pairing during peak saturday afternoon checkout—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-03,iOS,6.4.2,en-US
+REV-90472,,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-11,iOS,6.4.0,en-US
+REV-90913,40233-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-02,Android,6.3.9-a,en-US
+REV-90917,40736-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-04,iOS,6.4.2,en-US
+REV-90335,LS-40490,4,Support réactif et interface intuitive pour nos nouveaux serveurs à temps partiel. Rien à redire sur la caisse.,2026-09-03,Android,6.3.9-a,fr-CA
+REV-90531,,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-28,iOS,6.4.2,en-US
+REV-90520,,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-27,iOS,6.4.0,en-US
+REV-90255,40637-POS,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs. Serious dealbreaker for multi-location operators.",2026-11-15,iOS,6.4.2,en-US
+REV-90467,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-16,iOS,6.4.2,en-US
+REV-91077,40382-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-07,iOS,6.3.8,en-US
+REV-90612,LS-40658,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-26,Android,6.3.9-a,en-US
+REV-90135,LS-40657,2,Checkout reliability fell off a cliff recently. Our mobile tap v2 just locks up on 'waiting for card' mid-lunch rush and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-10-20,iOS,6.4.2,en-US
+REV-90375,40184-POS,1,Super impressive how effortless they make raising processing fees while taking 72 hours to answer a critical payout ticket. Truly peak hospitality tech!,2026-11-29,iOS,6.4.2,en-US
+REV-90635,LS-40483,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-22,iOS,6.4.2,en-US
+REV-90611,LS-40682,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-08,iOS,6.4.2,en-US
+REV-90496,,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-20,Android,6.3.9-a,en-US
+REV-90752,LS-40505,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-28,iOS,6.4.2,en-US
+REV-90511,,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-15,iOS,6.4.0,en-US
+REV-90996,40211-POS,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-23,iOS,6.4.2,en-US
+REV-90730,40452,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-09,Android,6.3.9-a,en-US
+REV-90999,40563-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-24,iOS,6.4.2,en-US
+REV-90108,40417-POS,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Bluetooth reader beeps once, then the checkout spinner hangs forever mid-lunch rush.",2026-09-04,iOS,6.4.1,en-US
+REV-90847,LS-40285,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-25,iOS,6.3.8,en-US
+REV-90484,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-18,iOS,6.3.8,en-US
+REV-90685,40718-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-16,Android,6.4.1-a,en-US
+REV-90105,LS-40230,2,Checkout reliability fell off a cliff recently. Hardware quality has tanked lately—verifone e285 drops connection constantly during peak saturday afternoon checkout even sitting 6 inches from the counter stand. Embarrassing in front of regulars.,2026-10-18,iOS,6.4.1,en-US
+REV-90937,40145-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-10,Android,6.3.9-a,en-US
+REV-91027,40412-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-24,Android,6.4.1-a,en-US
+REV-90316,40220-POS,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-11-03,iOS,6.4.2,fr-CA
+REV-90260,40137-POS,2,Great register UI ruined by back-office Payments headaches: reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs.,2026-10-06,iOS,6.4.0,en-US
+REV-90155,,2,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Smart Terminal beeps once, then the checkout spinner hangs forever during peak Saturday afternoon checkout.",2026-11-14,iOS,6.4.2,en-US
+REV-90564,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-29,Android,6.4.1-a,en-US
+REV-90634,40662-POS,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-13,iOS,6.4.1,en-US
+REV-90748,40150-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-29,Android,6.3.9-a,en-US
+REV-90905,40661-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-09,iOS,6.4.2,en-US
+REV-90269,40540-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair another unannounced 72-hour rolling reserve hold on our $31,400 weekend batch across 7 registers while our suppliers expect Monday ACH clears. Serious dealbreaker for multi-location operators.",2026-09-06,iOS,6.3.8,en-US
+REV-90839, ls_40143 ,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-20,iOS,6.4.0,en-US
+REV-90490,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-01,iOS,6.4.0,en-US
+REV-90772,40231-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-02,iOS,6.4.1,en-US
+REV-90449,40458-POS,1,Fix your broken garbage!! Every single weekend something else ruins service. Done paying premium prices for amateur hour.,2026-11-30,iOS,6.4.2,en-US
+REV-90343,,5,"Excellent outil pour gérer nos deux boutiques, le suivi des stocks par taille et couleur nous fait gagner un temps fou chaque semaine.",2026-10-01,iOS,6.3.8,fr-CA
+REV-90761,40481-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-14,iOS,6.4.2,en-US
+REV-90318, ls_40715 ,2,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-11-27,Android,6.3.9-a,fr-CA
+REV-90459,40467-POS,1,"Heads up to other restaurants: whenever your renewal date is within 60 days, their system artificially injects menu sync lag unless you sign a 3-year Enterprise lock-in.",2026-10-11,Android,6.3.9-a,en-US
+REV-90219,40495,1,Checkout reliability fell off a cliff recently. Our card reader just locks up on 'waiting for card' mid-lunch rush and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-05,iOS,6.4.2,en-US
+REV-90550,,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-09-18,iOS,6.4.1,en-US
+REV-90760,40667,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-17,iOS,6.3.8,en-US
+REV-90755,LS-40488,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-03,Android,6.3.9-a,en-US
+REV-91026,LS-40599,2,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-26,iOS,6.4.2,en-US
+REV-90655,40674-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-11,iOS,6.4.0,en-US
+REV-90810,40173-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-30,Android,6.4.1-a,en-US
+REV-90437,,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-09-12,iOS,6.3.8,en-US
+REV-90540,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-19,iOS,6.4.1,en-US
+REV-90833,LS-40518,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-21,Android,6.3.9-a,en-US
+REV-90210,,2,Checkout reliability fell off a cliff recently. The tap terminal loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-22,iOS,6.4.2,en-US
+REV-90470,,3,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-08,Android,6.4.1-a,en-US
+REV-90337,,5,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-10-08,Android,6.4.1-a,fr-CA
+REV-90457,,1,"Heads up to other restaurants: whenever your renewal date is within 60 days, their system artificially injects menu sync lag unless you sign a 3-year Enterprise lock-in.",2026-10-06,iOS,6.4.0,en-US
+REV-90695,40394-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-10,iOS,6.4.0,en-US
+REV-90146,40599-POS,1,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely during peak Saturday afternoon checkout until we toggle Bluetooth off and back on.,2026-10-24,iOS,6.4.2,en-US
+REV-90235,LS-40143,2,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely during peak saturday afternoon checkout until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-11-24,iOS,6.4.2,en-US
+REV-90396,LS-40135,1,Gotta hand it to Lightspeed—nothing builds team bonding quite like hand-writing paper credit slips in 2026 while support sends cheerful bot emojis. Masterpiece!,2026-11-10,iOS,6.4.2,en-US
+REV-90455,LS-40661,1,"Heads up to other restaurants: whenever your renewal date is within 60 days, their system artificially injects menu sync lag unless you sign a 3-year Enterprise lock-in.",2026-09-28,Android,6.4.1-a,en-US
+REV-90268,LS-40411,1,"Great register UI ruined by back-office Payments headaches: another unannounced 72-hour rolling reserve hold on our $31,400 weekend batch across 7 registers while our suppliers expect Monday ACH clears.",2026-10-24,iOS,6.4.2,en-US
+REV-90504,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-07,Android,6.4.1-a,en-US
+REV-90120,40709-POS,2,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the tap terminal beeps once, then the checkout spinner hangs forever right when a customer taps Apple Pay.",2026-10-15,Android,6.4.1-a,en-US
+REV-91086,LS-40310,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-02,Android,6.3.9-a,en-US
+REV-90808,LS-40582,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-20,iOS,6.4.2,en-US
+REV-90428,40344-POS,1,Absolute nightmare today. Staff wanted to walk out mid-shift. Do better.,2026-09-27,Android,6.4.1-a,en-US
+REV-90409,40330-POS,1,Online shoppers keep buying out-of-stock footwear variants because child SKU handles from our legacy import aren't linking inventory deductions back to the POS master count.,2026-10-23,Web,6.4.1-a,en-US
+REV-90317,LS-40500,1,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-10-21,iOS,6.4.2,fr-CA
+REV-90586,LS-40618,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-29,iOS,6.4.1,en-US
+REV-90471,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-02,iOS,6.3.8,en-US
+REV-90429,,1,Fix your broken garbage!! Every single weekend something else ruins service. Done paying premium prices for amateur hour.,2026-11-07,Android,6.4.1-a,en-US
+REV-90277,LS-40574,1,"Great register UI ruined by back-office Payments headaches: Friday through Sunday batch settlements ($27,150 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow.",2026-10-29,iOS,6.4.2,en-US
+REV-90509,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-27,iOS,6.4.2,en-US
+REV-90390,40262-POS,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-09-14,Android,6.3.9-a,en-US
+REV-90479,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-30,iOS,6.4.2,en-US
+REV-90180,40365-POS,2,1-2 stars until they replace these flaky readers—we thought our Mobile Tap V2 dock was faulty because contactless payments keep timing out every third or fourth contactless tap and forcing awkward re-rings.,2026-11-19,iOS,6.4.2,en-US
+REV-90722,LS-40689,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-09,Android,6.3.9-a,en-US
+REV-90220,,2,"Used to be rock solid, now we thought our Mobile Tap V2 dock was faulty because contactless payments keep timing out during peak Saturday afternoon checkout and forcing awkward re-rings. Thinking our hardware batch is defective.",2026-10-26,iOS,6.4.2,en-US
+REV-90115,,1,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely with 10 people in line until we toggle Bluetooth off and back on.,2026-09-16,Android,6.4.1-a,en-US
+REV-90541,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-03,iOS,6.4.0,en-US
+REV-90524,,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-07,iOS,6.4.1,en-US
+REV-90712,40528-POS,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-12,iOS,6.4.1,en-US
+REV-90544,,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-26,Android,6.3.9-a,en-US
+REV-90725,40558-POS,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-11-13,Android,6.4.1-a,en-US
+REV-90399,40640-POS,1,"What a delightful surprise discovering that archiving one seasonal vendor wiped out half our custom barcode labels. Pure magic, couldn't ask for better chaos!",2026-11-12,Android,6.3.9-a,en-US
+REV-91089,40363-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-06,iOS,6.3.8,en-US
+REV-90648,40489-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-09,iOS,6.4.1,en-US
+REV-90299,40297-POS,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-09-13,iOS,6.4.0,fr-CA
+REV-90603,40612,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-26,iOS,6.4.2,en-US
+REV-90991,LS-40285,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-07,iOS,6.4.2,en-US
+REV-91072,40539-POS,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-13,Android,6.4.1-a,en-US
+REV-90174,40143-POS,2,"Used to be rock solid, now the contactless puck loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit. Thinking our hardware batch is defective.",2026-11-30,iOS,6.4.2,en-US
+REV-90578,40625-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-02,iOS,6.4.2,en-US
+REV-90137,40598,1,Checkout reliability fell off a cliff recently. Our bluetooth reader just locks up on 'waiting for card' right when a customer taps apple pay and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-18,iOS,6.4.2,en-US
+REV-90563,,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-16,Android,6.3.9-a,en-US
+REV-91011,40323-POS,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-29,iOS,6.4.2,en-US
+REV-90153,40288-POS,1,Checkout reliability fell off a cliff recently. The contactless puck loses pairing every third or fourth contactless tap—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-10-26,iOS,6.4.2,en-US
+REV-90577,40248,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-08,iOS,6.3.8,en-US
+REV-90261,LS-40655,2,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs. Serious dealbreaker for multi-location operators.",2026-11-02,iOS,6.4.2,en-US
+REV-90886,40511-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-18,iOS,6.4.2,en-US
+REV-90325, ls_40205 ,1,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-09-08,iOS,6.4.1,fr-CA
+REV-90186,,1,Checkout reliability fell off a cliff recently. The mobile tap v2 loses pairing right when a customer taps apple pay—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-05,iOS,6.4.2,en-US
+REV-90425,40357-POS,1,Absolute nightmare today. Staff wanted to walk out mid-shift. Do better.,2026-11-07,Android,6.4.1-a,en-US
+REV-90391,LS-40418,1,Super impressive how effortless they make raising processing fees while taking 72 hours to answer a critical payout ticket. Truly peak hospitality tech!,2026-11-14,Android,6.4.1-a,en-US
+REV-90945,40229,2,"Good day-to-day register overall, though custom report filtering on mobile screen feels cramped.",2026-10-18,iOS,6.4.0,en-US
+REV-90480,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-13,Android,6.4.1-a,en-US
+REV-90756,40630-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-03,iOS,6.4.2,en-US
+REV-90970,40623-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-14,iOS,6.4.0,en-US
+REV-90534,,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-06,iOS,6.4.2,en-US
+REV-90703,LS-40521,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-08,iOS,6.4.0,en-US
+REV-90838,LS-40229,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-06,iOS,6.3.8,en-US
+REV-90256,40638-POS,1,Great register UI ruined by back-office Payments headaches: our bookkeeper spends 4 hours every Tuesday trying to tie net bank deposits to daily Z-totals because chargeback fee debits and Friday cutoff batches don't align with store close times.,2026-11-03,Android,6.4.1-a,en-US
+REV-90693,LS-40287,4,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-28,iOS,6.4.2,en-US
+REV-90481,,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-13,iOS,6.4.1,en-US
+REV-90977,LS-40144,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-14,Android,6.3.9-a,en-US
+REV-90386,40695-POS,1,Five-star applause for an update that turns a busy espresso bar into an unplugged paperweight every Saturday morning. Customers just LOVE staring at a spinning wheel!,2026-09-08,iOS,6.4.0,en-US
+REV-90952,LS-40200,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-02,iOS,6.4.2,en-US
+REV-90491,,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-18,iOS,6.4.1,en-US
+REV-90610,40695-POS,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-06,iOS,6.4.0,en-US
+REV-91029, ls_40635 ,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-23,Android,6.3.9-a,en-US
+REV-90136,,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Smart Terminal beeps once, then the checkout spinner hangs forever mid-lunch rush.",2026-11-01,iOS,6.4.2,en-US
+REV-90450,,1,Worst Friday shift in 6 years of running this shop thanks to Lightspeed. Fix it before you lose half your merchants.,2026-09-08,Android,6.3.9-a,en-US
+REV-90812, ls_40595 ,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-09,iOS,6.4.1,en-US
+REV-90172,40381-POS,2,Checkout reliability fell off a cliff recently. Hardware quality has tanked lately—bluetooth reader drops connection constantly right when a customer taps apple pay even sitting 6 inches from the counter stand. Embarrassing in front of regulars.,2026-10-24,iOS,6.4.2,en-US
+REV-90855,40719-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-14,iOS,6.4.1,en-US
+REV-90705,LS-40585,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-27,iOS,6.4.2,en-US
+REV-91059,LS-40309,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-15,iOS,6.4.1,en-US
+REV-90622,LS-40383,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-14,Android,6.3.9-a,en-US
+REV-90679,40635-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-05,iOS,6.4.0,en-US
+REV-90311,,2,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-09-26,Android,6.3.9-a,fr-CA
+REV-90452,40503-POS,1,"Heads up to other restaurants: whenever your renewal date is within 60 days, their system artificially injects menu sync lag unless you sign a 3-year Enterprise lock-in.",2026-11-05,Android,6.3.9-a,en-US
+REV-90439,40640,1,Total joke of a platform lately. Nothing works when you actually need it most and support is useless. Do NOT sign a contract.,2026-11-21,iOS,6.4.2,en-US
+REV-90383,LS-40582,1,"Oh brilliant, truly world-class innovation paying $289/mo just so our stock counts can magically re-zero themselves overnight before a holiday sale. Bravo team!",2026-09-09,Android,6.3.9-a,en-US
+REV-90830,40728-POS,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-09-08,iOS,6.4.1,en-US
+REV-90199, ls_40697 ,1,"1-2 stars until they replace these flaky readers—customers tap their Visa or phone and the Verifone e285 beeps once, then the checkout spinner hangs forever with 10 people in line.",2026-10-31,iOS,6.4.2,en-US
+REV-90242,LS-40328,1,"Great register UI ruined by back-office Payments headaches: at our processing volume (7 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors.",2026-09-05,Android,6.4.1-a,en-US
+REV-90688,LS-40646,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-08,iOS,6.4.0,en-US
+REV-91092,LS-40263,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-09,iOS,6.3.8,en-US
+REV-90147,40526-POS,1,Checkout reliability fell off a cliff recently. Tap-to-pay freezes completely after waking the stand from sleep until we toggle bluetooth off and back on. Embarrassing in front of regulars.,2026-10-30,iOS,6.4.2,en-US
+REV-90286,40703-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair reconciling Lightspeed Payments net deposits against gross POS totals is a nightmare—interchange/assessment fee adjustments are lumped into random mid-month deductions without batch IDs. Serious dealbreaker for multi-location operators.",2026-11-23,iOS,6.4.2,en-US
+REV-90187,LS-40691,2,Checkout reliability fell off a cliff recently. Our tap terminal just locks up on 'waiting for card' during peak saturday afternoon checkout and we have to force-quit the register screen. Embarrassing in front of regulars.,2026-11-15,iOS,6.4.2,en-US
+REV-90275, ls_40166 ,1,"Great register UI ruined by back-office Payments headaches: another unannounced 72-hour rolling reserve hold on our $27,150 weekend batch across 5 registers while our suppliers expect Monday ACH clears.",2026-09-27,iOS,6.3.8,en-US
+REV-90297,LS-40595,5,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-11-25,iOS,6.4.2,fr-CA
+REV-90320,40300-POS,5,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-10-04,iOS,6.3.8,fr-CA
+REV-90673,40108-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-26,iOS,6.4.2,en-US
+REV-90720,40261,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-15,Android,6.3.9-a,en-US
+REV-90112,40635,1,"Used to be rock solid, now our contactless puck just locks up on 'Waiting for Card' right when a customer taps Apple Pay and we have to force-quit the register screen. Thinking our hardware batch is defective.",2026-11-07,Android,6.4.1-a,en-US
+REV-90341,40481-POS,5,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-09-14,Android,6.3.9-a,fr-CA
+REV-90102,,1,Checkout reliability fell off a cliff recently. The bluetooth reader loses pairing with 10 people in line—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-09-02,iOS,6.4.1,en-US
+REV-91098, ls_40667 ,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-02,iOS,6.4.1,en-US
+REV-90549,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-26,iOS,6.4.2,en-US
+REV-91017,40738-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-17,Android,6.4.1-a,en-US
+REV-90420,40748-POS,3,Had two eCom inventory sync hiccups yesterday afternoon after editing variant barcodes manually in two browser tabs at once.,2026-09-19,iOS,6.4.1,en-US
+REV-90327,LS-40297,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-10-24,iOS,6.4.2,fr-CA
+REV-90817,LS-40177,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-14,iOS,6.4.2,en-US
+REV-90785,40495-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-09-29,iOS,6.4.1,en-US
+REV-90711,40353-POS,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-09-12,Android,6.3.9-a,en-US
+REV-91081,40493-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-11,Android,6.4.1-a,en-US
+REV-90690,40719,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-09-13,iOS,6.4.0,en-US
+REV-90556,,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-26,iOS,6.4.2,en-US
+REV-90824,40534-POS,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-29,Android,6.4.1-a,en-US
+REV-90994, ls_40418 ,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-04,Android,6.3.9-a,en-US
+REV-90109,,1,Checkout reliability fell off a cliff recently. The bluetooth reader loses pairing right when a customer taps apple pay—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-09-04,iOS,6.4.1,en-US
+REV-90152,LS-40184,1,"Used to be rock solid, now we thought our Smart Terminal dock was faulty because contactless payments keep timing out right when a customer taps Apple Pay and forcing awkward re-rings. Thinking our hardware batch is defective.",2026-11-18,iOS,6.4.2,en-US
+REV-90447,LS-40102,1,Broken again. 0 stars if I could. Calling our rep Monday morning to demand out of our agreement.,2026-10-15,iOS,6.4.1,en-US
+REV-90497,,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-10-22,iOS,6.4.2,en-US
+REV-90253,40247-POS,1,"Front-of-house staff enjoys the POS screen, sure, but from an owner's chair at our processing volume (6 active lanes), waiting 4-5 days for weekend funds to clear and getting cryptic blended fee lines on monthly statements has me pricing out competitors. Serious dealbreaker for multi-location operators.",2026-10-28,iOS,6.4.2,en-US
+REV-90154, ls_40632 ,1,1-2 stars until they replace these flaky readers—our tap terminal just locks up on 'Waiting for Card' during peak Saturday afternoon checkout and we have to force-quit the register screen.,2026-11-14,iOS,6.4.2,en-US
+REV-90607,40125-POS,2,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-07,Android,6.3.9-a,en-US
+REV-90424,,1,Absolute nightmare today. Staff wanted to walk out mid-shift. Do better.,2026-09-05,iOS,6.4.1,en-US
+REV-90920,40622-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-11-12,iOS,6.4.2,en-US
+REV-90296,40237-POS,4,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-09-08,Android,6.3.9-a,fr-CA
+REV-90854, ls_40376 ,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-16,Android,6.3.9-a,en-US
+REV-90441,,1,Absolute nightmare today. Staff wanted to walk out mid-shift. Do better.,2026-11-26,Android,6.3.9-a,en-US
+REV-90647,LS-40584,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-11-02,Android,6.3.9-a,en-US
+REV-90633,40698,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-01,iOS,6.4.0,en-US
+REV-90229, ls_40146 ,1,"Used to be rock solid, now tap-to-pay freezes completely with 10 people in line until we toggle Bluetooth off and back on. Thinking our hardware batch is defective.",2026-11-16,iOS,6.4.2,en-US
+REV-90500,,4,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-15,iOS,6.3.8,en-US
+REV-90934,40164-POS,3,Works reliably most days; wish offline mode synced large catalog edits a bit quicker when Wi-Fi comes back.,2026-11-20,iOS,6.4.2,en-US
+REV-90933,40500-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-09-07,iOS,6.4.0,en-US
+REV-90968,40171-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-10,iOS,6.4.2,en-US
+REV-90127, ls_40195 ,2,1-2 stars until they replace these flaky readers—we thought our Mobile Tap V2 dock was faulty because contactless payments keep timing out with 10 people in line and forcing awkward re-rings.,2026-10-26,iOS,6.4.2,en-US
+REV-90580,40180,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-01,iOS,6.4.2,en-US
+REV-90751,LS-40307,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-29,Android,6.4.1-a,en-US
+REV-90403,LS-40172,1,"Ever since our September catalog cutover, web orders for size/color variants aren't decrementing brick-and-mortar stock—we double-sold 6 winter jackets over the weekend that were already gone in-store.",2026-11-20,Web,6.3.9-a,en-US
+REV-90684,40648-POS,5,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-17,iOS,6.3.8,en-US
+REV-91004,40135-POS,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-11-20,iOS,6.4.2,en-US
+REV-90857,40697-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-23,Android,6.4.1-a,en-US
+REV-90926,40293-POS,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-11-06,Android,6.3.9-a,en-US
+REV-90322,40400-POS,4,Très fluide au comptoir même pendant le rush du samedi midi sur St-Denis. L'équipe adore la rapidité de recherche des articles.,2026-11-30,iOS,6.4.2,fr-CA
+REV-91000,LS-40740,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-10,iOS,6.4.2,en-US
+REV-90281,40435-POS,1,"Great register UI ruined by back-office Payments headaches: Friday through Sunday batch settlements ($27,150 this past weekend) keep getting pushed to Wednesday afternoon with zero explanation on the payout report, choking payroll cash flow.",2026-11-10,Android,6.4.1-a,en-US
+REV-90764,LS-40334,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-17,iOS,6.4.1,en-US
+REV-90446,40477-POS,1,Absolute nightmare today. Staff wanted to walk out mid-shift. Do better.,2026-11-21,iOS,6.4.2,en-US
+REV-90533,,4,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-01,iOS,6.4.2,en-US
+REV-90930, ls_40558 ,2,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-10-15,iOS,6.4.1,en-US
+REV-90156,40100,1,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely after waking the stand from sleep until we toggle Bluetooth off and back on.,2026-10-31,iOS,6.4.2,en-US
+REV-90738,LS-40566,5,"Clean interface, seasonal staff picked it up in one afternoon shift without mistakes.",2026-10-04,iOS,6.3.8,en-US
+REV-90300,40625-POS,1,"Le lecteur sans contact fige régulièrement au moment du pourboire pendant le service du souper, ce qui crée de longues files à la caisse.",2026-09-04,Android,6.4.1-a,fr-CA
+REV-90907,40110-POS,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-14,Android,6.4.1-a,en-US
+REV-90587,40409-POS,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-19,Android,6.4.1-a,en-US
+REV-91007,40298-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-12,iOS,6.4.1,en-US
+REV-90181,LS-40179,2,Checkout reliability fell off a cliff recently. The bluetooth reader loses pairing every third or fourth contactless tap—battery is at 94% so it's definitely a dying reader unit. Embarrassing in front of regulars.,2026-11-09,iOS,6.4.2,en-US
+REV-90844,40658-POS,4,Switched from an older countertop register in spring and haven't looked back—closing shift counts take 5 minutes.,2026-10-21,Android,6.4.1-a,en-US
+REV-90767,LS-40142,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-07,iOS,6.3.8,en-US
+REV-90360,,5,"Muy fácil de usar para todo el personal de piso, entrenamos a dos cajeros nuevos en menos de media hora sin errores.",2026-11-23,Android,6.4.1-a,es-MX
+REV-90103,,2,1-2 stars until they replace these flaky readers—we thought our Verifone e285 dock was faulty because contactless payments keep timing out with 10 people in line and forcing awkward re-rings.,2026-09-05,iOS,6.4.1,en-US
+REV-90125,LS-40141,1,1-2 stars until they replace these flaky readers—tap-to-pay freezes completely every third or fourth contactless tap until we toggle Bluetooth off and back on.,2026-11-04,iOS,6.4.2,en-US
+REV-91005,40270,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-09-26,iOS,6.4.0,en-US
+REV-90507,,5,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-10-26,iOS,6.4.2,en-US
+REV-90665,LS-40518,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-26,Android,6.3.9-a,en-US
+REV-90680, ls_40600 ,4,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-06,Android,6.3.9-a,en-US
+REV-90226,40449,2,"Used to be rock solid, now tap-to-pay freezes completely every third or fourth contactless tap until we toggle Bluetooth off and back on. Thinking our hardware batch is defective.",2026-10-28,iOS,6.4.2,en-US
+REV-90656,40163-POS,3,"Decent workflow for retail inventory, customer support chat queue can get slow on Friday afternoons.",2026-11-13,iOS,6.4.2,en-US
+REV-91079,LS-40144,3,"Solid POS features, subscription add-ons get pricey once you add extra registers and loyalty modules.",2026-10-04,Android,6.3.9-a,en-US
+REV-90175,,1,Checkout reliability fell off a cliff recently. We thought our tap terminal dock was faulty because contactless payments keep timing out after waking the stand from sleep and forcing awkward re-rings. Embarrassing in front of regulars.,2026-11-02,iOS,6.4.2,en-US
+REV-90638,40137-POS,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-28,Android,6.4.1-a,en-US
+REV-90623, ls_40218 ,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-09-16,iOS,6.4.1,en-US
+REV-90906,LS-40632,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-11-23,iOS,6.4.2,en-US
+REV-90364,LS-40573,1,"Cuando perdemos internet por unos minutos, el modo sin conexión tarda mucho en volver a sincronizar las comandas con cocina.",2026-10-02,Android,6.3.9-a,es-MX
+REV-90357,40343-POS,1,"Cuando perdemos internet por unos minutos, el modo sin conexión tarda mucho en volver a sincronizar las comandas con cocina.",2026-10-22,Android,6.4.1-a,es-MX
+REV-90923,40624,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-08,iOS,6.3.8,en-US
+REV-90333,LS-40454,1,"Les frais de transaction Lightspeed Payments sont difficiles à réconcilier en fin de mois pour notre comptable, les dépôts du vendredi arrivent souvent en retard après les jours fériés.",2026-10-21,Android,6.4.1-a,fr-CA
+REV-91032,40538-POS,4,"Solid POS app, loyalty points and digital receipts work great for repeat neighborhood regulars.",2026-09-16,Android,6.3.9-a,en-US
+REV-91080,LS-40449,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-10-12,iOS,6.4.1,en-US
+REV-91038,LS-40328,5,Runs our 3 boutique locations smoothly. Barcode scanning and matrix stock lookup on iPad save so much floor time.,2026-10-18,iOS,6.4.0,en-US
+REV-91013,LS-40487,5,Inventory purchase orders and vendor catalogs are miles ahead of what we used before.,2026-11-25,iOS,6.4.2,en-US
+REV-91095,LS-40626,5,Super intuitive table layout and split-bill flow for busy weekend brunch shifts.,2026-11-17,iOS,6.4.2,en-US
+REV-90340,40416-POS,1,"Depuis quelques semaines, la synchronisation des variantes entre l'entrepôt et la caisse accuse un retard agaçant, et impossible d'obtenir un suivi clair en français le soir.",2026-11-21,iOS,6.4.2,fr-CA

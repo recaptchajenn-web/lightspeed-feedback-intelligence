@@ -1,0 +1,4 @@
+mode,events,grouped_events,ungrouped_events,observed_groups,multi_channel,three_channel,multi_channel_pct
+enabled,5000,4642,358,1730,709,170,40.98
+disabled,5000,4642,358,2012,603,106,29.97
+five_digit,5000,4818,182,647,611,405,94.44

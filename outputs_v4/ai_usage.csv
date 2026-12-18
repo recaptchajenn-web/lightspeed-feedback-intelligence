@@ -1,0 +1,5 @@
+model,operation,source,scope,api_calls,errored_calls,items,usage_missing_calls,input_tokens,output_tokens,cached_input_tokens,estimated_usd
+gpt-5.4-mini-2026-03-17,classification,support,queue_history,2,0,3,0,2019,427,0,
+gpt-5.4-mini-2026-03-17,classification,survey,queue_history,1,0,2,0,1023,277,0,
+gpt-5.4-mini-2026-03-17,classification,review,queue_history,3,2,4,0,2980,563,0,
+gpt-5.4-mini-2026-03-17,classification,review,this_invocation,1,1,1,0,969,152,0,

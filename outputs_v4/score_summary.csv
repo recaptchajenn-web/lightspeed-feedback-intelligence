@@ -1,0 +1,4 @@
+score_type,metric,valid_n,events,numerator,value,mean,low_1_2
+nps,NPS,839,839,189,22.53,7.452,
+csat,CSAT 4–5 (%),761,761,560,73.59,3.95,153.0
+rating,App ratings 4–5 (%),1000,1000,536,53.6,3.29,377.0

@@ -1,0 +1,5 @@
+source,score_type,product_area,primary_theme,theme_scored_events,other_scored_events,theme_scored_inputs,other_scored_inputs,theme_mean_0_100,other_mean_0_100,mean_difference_0_100,theme_median_native,other_median_native,theme_native_distribution,other_native_distribution,exploratory_p,exploratory_adjusted_p
+review,rating,all,account_billing,1,1,1,1,0.0,0.0,0.0,1.0,1.0,"{""1"": 1}","{""1"": 1}",,
+review,rating,all,hardware,1,1,1,1,0.0,0.0,0.0,1.0,1.0,"{""1"": 1}","{""1"": 1}",,
+survey,nps,all,hardware,3,4,1,1,20.0,27.5,-7.5,2.0,2.5,"{""2"": 3}","{""2"": 2, ""3"": 1, ""4"": 1}",,
+survey,nps,all,inventory,4,3,1,1,27.5,20.0,7.5,2.5,2.0,"{""2"": 2, ""3"": 1, ""4"": 1}","{""2"": 3}",,

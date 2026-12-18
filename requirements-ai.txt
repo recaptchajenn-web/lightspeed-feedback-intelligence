@@ -1,0 +1,4 @@
+# Optional: only needed to send approved inputs to the OpenAI API.
+# Offline runs, cache replay and validation do not need it.
+-r requirements.txt
+openai>=2,<4

@@ -1,0 +1,3 @@
+source,sentiment,theme,business_impact,severity,events
+review,negative,checkout_pos,blocked_operations,high,1
+survey,negative,inventory,blocked_operations,high,4

@@ -1,0 +1,11 @@
+left_format,right_format,left_cores,right_cores,shared_cores
+LS-,LS_,603,503,79
+LS-,M-,603,142,133
+LS-,POS,603,302,281
+LS-,bare,603,683,515
+LS_,M-,503,142,20
+LS_,POS,503,302,41
+LS_,bare,503,683,152
+M-,POS,142,302,75
+M-,bare,142,683,119
+POS,bare,302,683,262

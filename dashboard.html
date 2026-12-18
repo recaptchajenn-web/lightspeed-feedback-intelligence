@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lightspeed feedback intelligence</title>
+<style>
+:root{--ink:#172c35;--muted:#46616a;--brand:#146d72;--line:#d7e3e2;--paper:#f0f6f5}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header{background:#123a41;color:white;padding:2.4rem max(1.25rem,calc((100vw - 72rem)/2)) 2rem}
+header p{color:#cce7e3;margin:.2rem 0} h1{margin:0;font-size:clamp(1.8rem,4vw,3rem);line-height:1.2}
+main{max-width:74rem;margin:auto;padding:1.25rem}
+h2{margin:0 0 .45rem;font-size:1.17rem} p{margin:.3rem 0 .7rem}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:1.1rem;min-width:0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.control{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+select{font:inherit;padding:.35rem .6rem;border:1px solid #97b3b5;border-radius:7px;background:white;color:var(--ink)}
+.kpis{display:flex;gap:2rem;flex-wrap:wrap;margin:.85rem 0}
+.kpis span{display:block;color:var(--muted);font-size:.9rem} .kpis strong{font-size:1.6rem}
+.month{display:grid;grid-template-columns:4.2rem 1fr 4rem;align-items:center;gap:.7rem;margin:.7rem 0}
+.track{background:#eaf2f1;height:1rem;border-radius:4px;overflow:hidden} .bar{height:100%;background:var(--brand)}
+.month strong{text-align:right;font-variant-numeric:tabular-nums}
+.metrics{width:100%;border-collapse:collapse;font-size:.92rem} .metrics th,.metrics td{text-align:left;border-bottom:1px solid var(--line);padding:.4rem}
+.metrics th{color:var(--muted);font-weight:650} .muted{color:var(--muted);font-size:.9rem}
+.scroll{overflow-x:auto} footer{padding:.8rem 0;color:var(--muted);font-size:.88rem}
+@media(max-width:750px){.cols{grid-template-columns:1fr}}
+</style></head>
+<body><header><p>September–November 2026</p><h1>Lightspeed feedback intelligence</h1></header>
+<main><section class="card"><div class="control"><h2>Feedback volume and AI coverage</h2>
+<label>Channel <select id="source"><option value="all">All sources</option><option value="support">Support tickets</option>
+<option value="survey">Surveys</option><option value="review">App Store reviews</option></select></label></div>
+<div class="kpis" id="kpis" aria-live="polite"></div><div id="bars"></div>
+<p class="muted">Events are individual submissions. The selected source shows eligible events and events with validated labels.</p>
+</section>
+<section class="card"><h2>Current AI coverage</h2><p>4,559 labeled of 4,588 eligible events · 0 abstained · 29 failed</p>
+<div class="scroll"><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>source</th>
+      <th>eligible</th>
+      <th>unique_pairs</th>
+      <th>labeled</th>
+      <th>abstained</th>
+      <th>failed</th>
+      <th>reviewed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>review</td>
+      <td>1000</td>
+      <td>206</td>
+      <td>979</td>
+      <td>0</td>
+      <td>21</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>support</td>
+      <td>2112</td>
+      <td>409</td>
+      <td>2110</td>
+      <td>0</td>
+      <td>2</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>survey</td>
+      <td>1476</td>
+      <td>73</td>
+      <td>1470</td>
+      <td>0</td>
+      <td>6</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div>
+<p class="muted">Reviewed counts distinct comments with a human review. Theme shares in the analytical tables use labeled events as their denominator.</p><p class='muted'><strong>Historical pilot</strong> 24 inputs submitted, 18 passed automated checks, and 3 accepted after review.</p></section>
+<section class="card"><h2>Evidence-backed stakeholder actions</h2><p class='muted'>Python screened the findings using verified metrics and reported operational impact.</p><h3>Product and Operations · payment failure</h3><p><strong>Measured feedback</strong> 211/4,559 labeled events reported an adverse impact, across 139 distinct source–comment inputs. The contributing sources had 4,588 eligible events (review 68/979, support 130/2110, survey 13/1470).</p><p><strong>Interpretation to test</strong> A payment processing failure. <strong>Proposed investigation</strong> Reproduce the reported failed payments. <strong>Independent evidence needed</strong> Authorization codes and processor incident records.</p><h3>Product · device pairing</h3><p><strong>Measured feedback</strong> 217/3,089 labeled events reported an adverse impact, across 144 distinct source–comment inputs. The contributing sources had 3,112 eligible events (review 56/979, support 161/2110).</p><p><strong>Interpretation to test</strong> Pairing or connection instability. <strong>Proposed investigation</strong> Replay pairing and recovery on affected device models. <strong>Independent evidence needed</strong> Device, firmware and pairing outcomes.</p><h3>Product · checkout pos</h3><p><strong>Measured feedback</strong> 104/3,089 labeled events reported an adverse impact, across 21 distinct source–comment inputs. The contributing sources had 3,112 eligible events (review 10/979, support 94/2110).</p><p><strong>Interpretation to test</strong> A checkout workflow problem. <strong>Proposed investigation</strong> Reproduce the reported checkout workflow problems. <strong>Independent evidence needed</strong> POS response times and transaction error traces.</p><h3>Changes in labeled feedback</h3><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>month</th>
+      <th>label</th>
+      <th>events</th>
+      <th>labeled_events</th>
+      <th>distinct_inputs</th>
+      <th>previous_labeled_events</th>
+      <th>change_pp</th>
+      <th>signal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-11</td>
+      <td>payment_failure</td>
+      <td>168</td>
+      <td>1595</td>
+      <td>140</td>
+      <td>1586.0</td>
+      <td>5.68</td>
+      <td>increasing_share</td>
+    </tr>
+    <tr>
+      <td>2026-10</td>
+      <td>migration</td>
+      <td>7</td>
+      <td>1586</td>
+      <td>2</td>
+      <td>1378.0</td>
+      <td>0.44</td>
+      <td>newly_observed</td>
+    </tr>
+  </tbody>
+</table><p class='muted'>Changes are descriptive screens based on the adjacent month and coverage. Each event is counted once per listed theme or tag.</p>
+<p class="muted">ARR, realized losses, confirmed churn and regulatory findings require additional data.</p></section>
+<div class="cols">
+<section class="card"><h2>Low app ratings rose over the quarter</h2><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Month</th>
+      <th>1–2 stars</th>
+      <th>Ratings</th>
+      <th>1–2 stars (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-09</td>
+      <td>89</td>
+      <td>299</td>
+      <td>29.77</td>
+    </tr>
+    <tr>
+      <td>2026-10</td>
+      <td>122</td>
+      <td>341</td>
+      <td>35.78</td>
+    </tr>
+    <tr>
+      <td>2026-11</td>
+      <td>166</td>
+      <td>360</td>
+      <td>46.11</td>
+    </tr>
+  </tbody>
+</table>
+<p class="muted">Compare iOS rollout exposure and telemetry before attributing the shift to a version.</p></section>
+<section class="card"><h2>Channel scorecards</h2><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Measure</th>
+      <th>Value</th>
+      <th>Responses</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NPS</td>
+      <td>22.53</td>
+      <td>839</td>
+    </tr>
+    <tr>
+      <td>CSAT 4–5 (%)</td>
+      <td>73.59</td>
+      <td>761</td>
+    </tr>
+    <tr>
+      <td>App ratings 4–5 (%)</td>
+      <td>53.60</td>
+      <td>1000</td>
+    </tr>
+  </tbody>
+</table>
+<p class="muted">NPS is a point score. CSAT and app figures are percentages of valid scores at 4 or 5.</p></section>
+<section class="card"><h2>Largest support categories</h2><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Category</th>
+      <th>Tickets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hardware &amp; Peripherals</td>
+      <td>657</td>
+    </tr>
+    <tr>
+      <td>Account &amp; Staff Management</td>
+      <td>426</td>
+    </tr>
+    <tr>
+      <td>Inventory &amp; Catalog</td>
+      <td>224</td>
+    </tr>
+    <tr>
+      <td>POS Configuration</td>
+      <td>206</td>
+    </tr>
+    <tr>
+      <td>Billing &amp; Subscription</td>
+      <td>205</td>
+    </tr>
+  </tbody>
+</table>
+<p class="muted">Category volume and ticket priority measure different things from merchant-reported severity.</p></section>
+<section class="card"><h2>Merchant linkage sensitivity</h2><div class="scroll"><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Grouping rule</th>
+      <th>Observed groups</th>
+      <th>Multi-channel</th>
+      <th>All 3</th>
+      <th>Multi-channel %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Exact LS/POS cores</td>
+      <td>1730</td>
+      <td>709</td>
+      <td>170</td>
+      <td>40.98</td>
+    </tr>
+    <tr>
+      <td>LS and POS separate</td>
+      <td>2012</td>
+      <td>603</td>
+      <td>106</td>
+      <td>29.97</td>
+    </tr>
+    <tr>
+      <td>Five-digit candidate keys</td>
+      <td>647</td>
+      <td>611</td>
+      <td>405</td>
+      <td>94.44</td>
+    </tr>
+  </tbody>
+</table></div>
+<p class="muted">Shares use observed groups in each scenario. The private review CSV uses five-digit candidate keys.</p></section>
+</div><section class="card"><h2>eCommerce synchronization complaints by cohort</h2>
+<div class="scroll"><table class="dataframe metrics">
+  <thead>
+    <tr style="text-align: right;">
+      <th>onboarding_cohort</th>
+      <th>support_tickets</th>
+      <th>sync_complaint_tickets</th>
+      <th>observed_affected_merchants</th>
+      <th>sync_tickets_excluding_marked_duplicates</th>
+      <th>variant_sync_tickets</th>
+      <th>variant_sync_observed_merchant_ids</th>
+      <th>sync_share_of_cohort_support_pct</th>
+      <th>share_of_all_sync_complaints_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>legacy_mig_2026_06A</td>
+      <td>352</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0.28</td>
+      <td>1.54</td>
+    </tr>
+    <tr>
+      <td>legacy_mig_2026_09B</td>
+      <td>199</td>
+      <td>53</td>
+      <td>42</td>
+      <td>49</td>
+      <td>120</td>
+      <td>70</td>
+      <td>26.63</td>
+      <td>81.54</td>
+    </tr>
+    <tr>
+      <td>organic_2025_Q1</td>
+      <td>90</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3.33</td>
+      <td>4.62</td>
+    </tr>
+    <tr>
+      <td>organic_2025_Q2</td>
+      <td>262</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>organic_2025_Q3</td>
+      <td>183</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0.55</td>
+      <td>1.54</td>
+    </tr>
+    <tr>
+      <td>organic_2025_Q4</td>
+      <td>410</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>organic_2026_Q1</td>
+      <td>482</td>
+      <td>7</td>
+      <td>6</td>
+      <td>6</td>
+      <td>7</td>
+      <td>6</td>
+      <td>1.45</td>
+      <td>10.77</td>
+    </tr>
+    <tr>
+      <td>organic_2026_Q2</td>
+      <td>334</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>plus_upgrade_2026_Q1</td>
+      <td>88</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table></div>
+<p class="muted">Complaint shares use support tickets as the denominator. Affected merchants are distinct observed support merchant ID tokens.</p></section>
+<footer>Source metrics use the three provided exports. Segment and score tables show the full assessment window.</footer></main>
+<script>
+const data = {"support": {"months": [704, 826, 870], "total": 2400, "eligible": 2112, "labeled": 2110}, "survey": {"months": [502, 562, 536], "total": 1600, "eligible": 1476, "labeled": 1470}, "review": {"months": [299, 341, 360], "total": 1000, "eligible": 1000, "labeled": 979}};
+const select = document.querySelector("#source");
+const names = ["Sep", "Oct", "Nov"];
+const max = Math.max(...names.map((_, i) => Object.values(data).reduce((sum, s) => sum + s.months[i], 0)));
+function render() {
+  const rows = select.value === "all" ? Object.values(data) : [data[select.value]];
+  const sum = field => rows.reduce((n, row) => n + row[field], 0);
+  document.querySelector("#kpis").innerHTML = [["total","Feedback events"],["eligible","Eligible for AI"],["labeled","AI-labeled events"]]
+    .map(([key,label]) => `<div><span>${label}</span><strong>${sum(key).toLocaleString()}</strong></div>`).join("");
+  document.querySelector("#bars").innerHTML = names.map((month, i) => {
+    const count = rows.reduce((n,row) => n + row.months[i], 0);
+    return `<div class="month"><span>${month}</span><div class="track" aria-hidden="true"><div class="bar" style="width:${100*count/max}%"></div></div><strong>${count.toLocaleString()}</strong></div>`;
+  }).join("");
+}
+select.addEventListener("change",render);
+render();
+</script></body></html>

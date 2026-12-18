@@ -1,0 +1,47 @@
+name: Validate pipeline
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+
+      - name: Install locked dependencies
+        run: python -m pip install -r requirements-lock.txt
+
+      - name: Contract checks
+        run: python validate.py
+
+      - name: Deterministic baseline matches committed outputs
+        run: |
+          python pipeline.py --out "$RUNNER_TEMP/baseline"
+          for f in outputs/*.csv; do
+            cmp "$f" "$RUNNER_TEMP/baseline/$(basename "$f")"
+          done
+          echo "All $(ls outputs/*.csv | wc -l) baseline CSVs reproduced exactly."
+
+      - name: Offline replay of the v4 AI cache matches committed results
+        run: |
+          python pipeline.py --ai-directory private_ai_v4 --out "$RUNNER_TEMP/replay_v4"
+          for f in outputs_v4_full/*.csv; do
+            name=$(basename "$f")
+            # ai_usage.csv records API calls per invocation; a replay makes none.
+            [ "$name" = "ai_usage.csv" ] && continue
+            cmp "$f" "$RUNNER_TEMP/replay_v4/$name"
+          done
+          git diff --exit-code -- private_ai_v4
+          echo "v4 AI aggregates reproduced exactly from the cache, with no API calls."

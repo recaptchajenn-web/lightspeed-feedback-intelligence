@@ -1,0 +1,4 @@
+source,sentiment,theme,business_impact,severity,events
+review,negative,hardware,degraded_operations,medium,1
+support,negative,inventory,degraded_operations,medium,1
+survey,positive,checkout_pos,explicit_no_disruption,none,1

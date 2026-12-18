@@ -1,0 +1,13 @@
+source,score_type,score,sentiment,ai_score_signal,events,paired_events,pct_of_paired
+review,rating,1,mixed,ambiguous_text,2,7,28.57
+review,rating,1,negative,no_strong_mismatch,2,7,28.57
+review,rating,2,negative,no_strong_mismatch,3,7,42.86
+survey,csat,4,positive,no_strong_mismatch,25,69,36.23
+survey,csat,5,positive,no_strong_mismatch,44,69,63.77
+survey,nps,1,negative,no_strong_mismatch,2,61,3.28
+survey,nps,2,negative,no_strong_mismatch,7,61,11.48
+survey,nps,3,negative,no_strong_mismatch,1,61,1.64
+survey,nps,4,negative,no_strong_mismatch,1,61,1.64
+survey,nps,8,positive,no_strong_mismatch,19,61,31.15
+survey,nps,9,positive,no_strong_mismatch,14,61,22.95
+survey,nps,10,positive,no_strong_mismatch,17,61,27.87

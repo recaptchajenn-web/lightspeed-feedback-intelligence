@@ -1,0 +1,30 @@
+# Credentials: only the empty template is tracked
+.env
+.env.*
+!.env.example
+
+# Local environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Event-level audit exports: regenerated locally with --local-audit
+private_audit*/
+
+# Superseded AI queues and caches (private_ai_v4/ is published deliberately; see README)
+private_ai/
+private_ai_v2/
+private_ai_v3/
+
+# Writer lock left by an interrupted AI run
+.writing/
+
+# Local re-run folders suggested in the README
+replay_v4/
+rebuilt/
+
+# data/ is published deliberately: it is synthetic assessment data (see README)

@@ -1,0 +1,4 @@
+source,file,sha256,raw,retained,exact_duplicates_removed,exact_source_id_timestamp_pairs_repeated,missing_id,blank_text,distinct_nonblank_text,repeat_text_events_beyond_first,top_text_repeats,invalid_dates,outside_dates,min_date,max_date,invalid_scores,marked_merged,missed_duplicates,automated_closure,predefined_auto_reply
+support,support_tickets.json,56fbb4fbf48a203eed640ce59514c17a6ceb739651b0bc5fe887142b841aed34,2400,2400,0,0,0,0,415,1985,81,0,0,2026-09-01,2026-11-30,0,87,81,125,69
+survey,surveys.csv,45ac848794573494069a6d6f5c4951caa13603202614117aa49ece97d3e38019,1600,1600,0,0,0,124,73,1403,119,0,0,2026-09-01,2026-11-30,0,0,0,0,0
+review,app_store_reviews.csv,c2968f525264f466b6e980cf1df895f1419defd1cd8b6e4ab5346bfe69623c14,1000,1000,0,0,182,0,206,794,92,0,0,2026-09-01,2026-11-30,0,0,0,0,0

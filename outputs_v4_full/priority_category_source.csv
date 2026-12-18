@@ -1,0 +1,18 @@
+submission_source,ticket_category,ticket_priority,events
+email_webhook,General Inquiry,low,127
+in_app_chat,Account & Staff Management,normal,426
+in_app_chat,Billing & Subscription,normal,205
+in_app_chat,General Inquiry,urgent,40
+in_app_chat,Hardware & Peripherals,high,61
+in_app_chat,Hardware & Peripherals,normal,534
+in_app_chat,Hardware & Peripherals,urgent,62
+in_app_chat,Inventory & Catalog,normal,224
+in_app_chat,POS Configuration,high,8
+in_app_chat,POS Configuration,normal,198
+in_app_chat,Payments & Settlements,high,2
+in_app_chat,Payments & Settlements,normal,42
+in_app_chat,Reporting & Analytics,high,7
+in_app_chat,Reporting & Analytics,normal,184
+in_app_chat,eCommerce & Omnichannel,high,120
+in_app_chat,eCommerce & Omnichannel,normal,32
+owner_email_portal,Payments & Settlements,high,128

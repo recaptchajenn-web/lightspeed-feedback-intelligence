@@ -1,0 +1,13 @@
+source,merchant_id_format,events,distinct_raw_ids,distinct_clean_tokens
+review,LS-,234,185,185
+review,LS_,90,83,83
+review,POS,420,302,302
+review,bare,74,72,72
+review,missing,182,0,0
+support,LS-,383,268,268
+support,LS_,613,370,370
+support,M-,176,142,142
+support,bare,1228,647,647
+survey,LS-,1296,708,549
+survey,LS_,127,115,115
+survey,bare,177,153,153

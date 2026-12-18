@@ -1,0 +1,10 @@
+onboarding_cohort,support_tickets,sync_complaint_tickets,observed_affected_merchants,sync_tickets_excluding_marked_duplicates,variant_sync_tickets,variant_sync_observed_merchant_ids,sync_share_of_cohort_support_pct,share_of_all_sync_complaints_pct
+legacy_mig_2026_06A,352,1,1,1,1,1,0.28,1.54
+legacy_mig_2026_09B,199,53,42,49,120,70,26.63,81.54
+organic_2025_Q1,90,3,3,3,3,3,3.33,4.62
+organic_2025_Q2,262,0,0,0,0,0,0.0,0.0
+organic_2025_Q3,183,1,1,1,1,1,0.55,1.54
+organic_2025_Q4,410,0,0,0,0,0,0.0,0.0
+organic_2026_Q1,482,7,6,6,7,6,1.45,10.77
+organic_2026_Q2,334,0,0,0,0,0,0.0,0.0
+plus_upgrade_2026_Q1,88,0,0,0,0,0,0.0,0.0

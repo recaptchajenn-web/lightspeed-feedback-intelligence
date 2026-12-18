@@ -1,0 +1,16 @@
+source,platform,app_version,events
+review,Android,6.3.9-a,163
+review,Android,6.4.1-a,141
+review,Web,6.3.9-a,5
+review,Web,6.4.1-a,5
+review,iOS,6.3.8,96
+review,iOS,6.4.0,103
+review,iOS,6.4.1,102
+review,iOS,6.4.2,385
+support,Android,6.3.9-a,362
+support,Android,6.4.1-a,422
+support,Web,web-2026.10,70
+support,iOS,6.3.8,265
+support,iOS,6.4.0,230
+support,iOS,6.4.1,300
+support,iOS,6.4.2,751
